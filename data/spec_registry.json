@@ -1,0 +1,452 @@
+{
+  "schema_version": "1.0",
+  "parent_categories": {
+    "3c": "3C数码",
+    "apparel": "服饰鞋包",
+    "skincare": "美妆个护"
+  },
+  "subcategories": {
+    "laptop_bag": {
+      "zh_name": "笔记本电脑包",
+      "parent": "3c",
+      "sw_base": "begi la kompyuta",
+      "sw_paraphrase": "mkoba wa kompyuta",
+      "sw_noisy": "begi ya kompyta",
+      "sw_ood": "kipochi cha pc",
+      "specs": {
+        "screen_size": {
+          "zh": "屏幕尺寸",
+          "unit": "寸",
+          "range": [
+            13.0,
+            17.3
+          ]
+        },
+        "weight_g": {
+          "zh": "重量",
+          "unit": "g",
+          "range": [
+            320,
+            980
+          ]
+        }
+      }
+    },
+    "gan_charger": {
+      "zh_name": "氮化镓充电器",
+      "parent": "3c",
+      "sw_base": "chaja ya simu",
+      "sw_paraphrase": "kifaa cha kuchaji",
+      "sw_noisy": "chaja y simu",
+      "sw_ood": "adapta ya umeme",
+      "specs": {
+        "power_w": {
+          "zh": "输出功率",
+          "unit": "W",
+          "range": [
+            20,
+            140
+          ]
+        },
+        "ports": {
+          "zh": "接口数",
+          "unit": "个",
+          "range": [
+            1,
+            4
+          ]
+        }
+      }
+    },
+    "docking_station": {
+      "zh_name": "拓展坞",
+      "parent": "3c",
+      "sw_base": "kituo cha uunganisho",
+      "sw_paraphrase": "kigawanyaji cha usb",
+      "sw_noisy": "kituo cha uunganish",
+      "sw_ood": "adapta ya bandari",
+      "specs": {
+        "ports": {
+          "zh": "接口数",
+          "unit": "个",
+          "range": [
+            4,
+            12
+          ]
+        },
+        "power_w": {
+          "zh": "供电功率",
+          "unit": "W",
+          "range": [
+            60,
+            100
+          ]
+        }
+      }
+    },
+    "mech_keyboard": {
+      "zh_name": "机械键盘",
+      "parent": "3c",
+      "sw_base": "kibodi ya mitambo",
+      "sw_paraphrase": "kibodi ya kompyuta",
+      "sw_noisy": "kibodi mitambo",
+      "sw_ood": "ubao wa kuchapa",
+      "specs": {
+        "keys": {
+          "zh": "按键数",
+          "unit": "键",
+          "range": [
+            61,
+            108
+          ]
+        },
+        "weight_g": {
+          "zh": "重量",
+          "unit": "g",
+          "range": [
+            520,
+            1350
+          ]
+        }
+      }
+    },
+    "anc_headphone": {
+      "zh_name": "头戴式降噪耳机",
+      "parent": "3c",
+      "sw_base": "vipokea sauti",
+      "sw_paraphrase": "hedifoni",
+      "sw_noisy": "vipokea saut",
+      "sw_ood": "spika za masikio",
+      "specs": {
+        "battery_h": {
+          "zh": "续航时长",
+          "unit": "h",
+          "range": [
+            20,
+            65
+          ]
+        },
+        "noise_db": {
+          "zh": "降噪深度",
+          "unit": "dB",
+          "range": [
+            30,
+            50
+          ]
+        }
+      }
+    },
+    "power_bank": {
+      "zh_name": "移动电源",
+      "parent": "3c",
+      "sw_base": "betri ya akiba",
+      "sw_paraphrase": "benki ya umeme",
+      "sw_noisy": "betri y akiba",
+      "sw_ood": "hifadhi ya nguvu",
+      "specs": {
+        "capacity_mah": {
+          "zh": "容量",
+          "unit": "mAh",
+          "range": [
+            5000,
+            30000
+          ]
+        },
+        "power_w": {
+          "zh": "快充功率",
+          "unit": "W",
+          "range": [
+            18,
+            100
+          ]
+        }
+      }
+    },
+    "usb_cable": {
+      "zh_name": "快充数据线",
+      "parent": "3c",
+      "sw_base": "waya wa kuchaji",
+      "sw_paraphrase": "kebo ya data",
+      "sw_noisy": "waya kuchaji",
+      "sw_ood": "kamba ya simu",
+      "specs": {
+        "length_m": {
+          "zh": "线长",
+          "unit": "m",
+          "range": [
+            0.5,
+            3.0
+          ]
+        },
+        "power_w": {
+          "zh": "承载功率",
+          "unit": "W",
+          "range": [
+            60,
+            240
+          ]
+        }
+      }
+    },
+    "wireless_mouse": {
+      "zh_name": "无线鼠标",
+      "parent": "3c",
+      "sw_base": "panya wa kompyuta",
+      "sw_paraphrase": "kipanya kisichotumia waya",
+      "sw_noisy": "panya kompyuta",
+      "sw_ood": "kielekezi cha mkono",
+      "specs": {
+        "dpi": {
+          "zh": "DPI",
+          "unit": "DPI",
+          "range": [
+            1600,
+            26000
+          ]
+        },
+        "weight_g": {
+          "zh": "重量",
+          "unit": "g",
+          "range": [
+            45,
+            115
+          ]
+        }
+      }
+    },
+    "hoodie": {
+      "zh_name": "卫衣",
+      "parent": "apparel",
+      "sw_base": "sweta yenye kofia",
+      "sw_paraphrase": "hudi ya pamba",
+      "sw_noisy": "sweta y kofia",
+      "sw_ood": "vazi la baridi",
+      "specs": {
+        "fabric_gsm": {
+          "zh": "克重",
+          "unit": "g/m²",
+          "range": [
+            260,
+            480
+          ]
+        },
+        "cotton_pct": {
+          "zh": "含棉量",
+          "unit": "%",
+          "range": [
+            60,
+            100
+          ]
+        }
+      }
+    },
+    "shell_jacket": {
+      "zh_name": "冲锋衣",
+      "parent": "apparel",
+      "sw_base": "koti la mvua",
+      "sw_paraphrase": "jaketi ya nje",
+      "sw_noisy": "koti l mvua",
+      "sw_ood": "nguo ya mlima",
+      "specs": {
+        "waterproof_mm": {
+          "zh": "防水指数",
+          "unit": "mm",
+          "range": [
+            5000,
+            20000
+          ]
+        },
+        "weight_g": {
+          "zh": "重量",
+          "unit": "g",
+          "range": [
+            320,
+            780
+          ]
+        }
+      }
+    },
+    "tshirt": {
+      "zh_name": "T恤",
+      "parent": "apparel",
+      "sw_base": "fulana ya mikono mifupi",
+      "sw_paraphrase": "shati la pamba",
+      "sw_noisy": "fulana mikono",
+      "sw_ood": "nguo ya joto",
+      "specs": {
+        "fabric_gsm": {
+          "zh": "克重",
+          "unit": "g/m²",
+          "range": [
+            160,
+            280
+          ]
+        },
+        "cotton_pct": {
+          "zh": "含棉量",
+          "unit": "%",
+          "range": [
+            80,
+            100
+          ]
+        }
+      }
+    },
+    "knit_cardigan": {
+      "zh_name": "针织开衫",
+      "parent": "apparel",
+      "sw_base": "sweta ya vifungo",
+      "sw_paraphrase": "koti la sufu",
+      "sw_noisy": "sweta vifungo",
+      "sw_ood": "blazi ya nyuzi",
+      "specs": {
+        "wool_pct": {
+          "zh": "羊毛含量",
+          "unit": "%",
+          "range": [
+            10,
+            65
+          ]
+        },
+        "weight_g": {
+          "zh": "重量",
+          "unit": "g",
+          "range": [
+            280,
+            560
+          ]
+        }
+      }
+    },
+    "cargo_pants": {
+      "zh_name": "工装裤",
+      "parent": "apparel",
+      "sw_base": "suruali ya kazi",
+      "sw_paraphrase": "suruali yenye mifuko",
+      "sw_noisy": "suruali y kazi",
+      "sw_ood": "vazi la miguu",
+      "specs": {
+        "pockets": {
+          "zh": "口袋数",
+          "unit": "个",
+          "range": [
+            4,
+            8
+          ]
+        },
+        "cotton_pct": {
+          "zh": "含棉量",
+          "unit": "%",
+          "range": [
+            55,
+            98
+          ]
+        }
+      }
+    },
+    "face_cream": {
+      "zh_name": "面霜",
+      "parent": "skincare",
+      "sw_base": "krimu ya uso",
+      "sw_paraphrase": "mafuta ya ngozi",
+      "sw_noisy": "krimu y uso",
+      "sw_ood": "dawa ya kupaka",
+      "specs": {
+        "volume_ml": {
+          "zh": "容量",
+          "unit": "ml",
+          "range": [
+            30,
+            100
+          ]
+        },
+        "ceramide_pct": {
+          "zh": "修护浓度",
+          "unit": "%",
+          "range": [
+            1,
+            5
+          ]
+        }
+      }
+    },
+    "cleanser": {
+      "zh_name": "氨基酸洁面",
+      "parent": "skincare",
+      "sw_base": "sabuni ya uso",
+      "sw_paraphrase": "kisafisha uso",
+      "sw_noisy": "sabuni y uso",
+      "sw_ood": "povu la kuosha",
+      "specs": {
+        "volume_ml": {
+          "zh": "容量",
+          "unit": "ml",
+          "range": [
+            80,
+            200
+          ]
+        },
+        "ph_value": {
+          "zh": "pH值",
+          "unit": "pH",
+          "range": [
+            5.0,
+            6.5
+          ]
+        }
+      }
+    },
+    "sunscreen": {
+      "zh_name": "防晒霜",
+      "parent": "skincare",
+      "sw_base": "krimu ya jua",
+      "sw_paraphrase": "kinga ya mionzi",
+      "sw_noisy": "krimu y jua",
+      "sw_ood": "losheni ya mwanga",
+      "specs": {
+        "volume_ml": {
+          "zh": "容量",
+          "unit": "ml",
+          "range": [
+            30,
+            100
+          ]
+        },
+        "spf": {
+          "zh": "防晒指数",
+          "unit": "SPF",
+          "range": [
+            30,
+            50
+          ]
+        }
+      }
+    },
+    "toner": {
+      "zh_name": "爽肤水",
+      "parent": "skincare",
+      "sw_base": "maji ya ngozi",
+      "sw_paraphrase": "tona ya uso",
+      "sw_noisy": "maji y ngozi",
+      "sw_ood": "kinywaji cha ngozi",
+      "specs": {
+        "volume_ml": {
+          "zh": "容量",
+          "unit": "ml",
+          "range": [
+            120,
+            400
+          ]
+        },
+        "alcohol_free": {
+          "zh": "无酒精",
+          "unit": "",
+          "enum": [
+            "是",
+            "否"
+          ]
+        }
+      }
+    }
+  }
+}

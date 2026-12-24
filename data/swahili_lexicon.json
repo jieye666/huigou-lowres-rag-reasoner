@@ -1,0 +1,147 @@
+{
+  "language_pair": "sw-zh",
+  "price_intents": {
+    "sasa": "final_price",
+    "leo": "final_price",
+    "awali": "original_price",
+    "zamani": "original_price"
+  },
+  "pairs": [
+    {
+      "subcategory": "laptop_bag",
+      "zh_name": "笔记本电脑包",
+      "sw_base": "begi la kompyuta",
+      "sw_paraphrase": "mkoba wa kompyuta",
+      "sw_noisy": "begi ya kompyta",
+      "sw_ood": "kipochi cha pc"
+    },
+    {
+      "subcategory": "gan_charger",
+      "zh_name": "氮化镓充电器",
+      "sw_base": "chaja ya simu",
+      "sw_paraphrase": "kifaa cha kuchaji",
+      "sw_noisy": "chaja y simu",
+      "sw_ood": "adapta ya umeme"
+    },
+    {
+      "subcategory": "docking_station",
+      "zh_name": "拓展坞",
+      "sw_base": "kituo cha uunganisho",
+      "sw_paraphrase": "kigawanyaji cha usb",
+      "sw_noisy": "kituo cha uunganish",
+      "sw_ood": "adapta ya bandari"
+    },
+    {
+      "subcategory": "mech_keyboard",
+      "zh_name": "机械键盘",
+      "sw_base": "kibodi ya mitambo",
+      "sw_paraphrase": "kibodi ya kompyuta",
+      "sw_noisy": "kibodi mitambo",
+      "sw_ood": "ubao wa kuchapa"
+    },
+    {
+      "subcategory": "anc_headphone",
+      "zh_name": "头戴式降噪耳机",
+      "sw_base": "vipokea sauti",
+      "sw_paraphrase": "hedifoni",
+      "sw_noisy": "vipokea saut",
+      "sw_ood": "spika za masikio"
+    },
+    {
+      "subcategory": "power_bank",
+      "zh_name": "移动电源",
+      "sw_base": "betri ya akiba",
+      "sw_paraphrase": "benki ya umeme",
+      "sw_noisy": "betri y akiba",
+      "sw_ood": "hifadhi ya nguvu"
+    },
+    {
+      "subcategory": "usb_cable",
+      "zh_name": "快充数据线",
+      "sw_base": "waya wa kuchaji",
+      "sw_paraphrase": "kebo ya data",
+      "sw_noisy": "waya kuchaji",
+      "sw_ood": "kamba ya simu"
+    },
+    {
+      "subcategory": "wireless_mouse",
+      "zh_name": "无线鼠标",
+      "sw_base": "panya wa kompyuta",
+      "sw_paraphrase": "kipanya kisichotumia waya",
+      "sw_noisy": "panya kompyuta",
+      "sw_ood": "kielekezi cha mkono"
+    },
+    {
+      "subcategory": "hoodie",
+      "zh_name": "卫衣",
+      "sw_base": "sweta yenye kofia",
+      "sw_paraphrase": "hudi ya pamba",
+      "sw_noisy": "sweta y kofia",
+      "sw_ood": "vazi la baridi"
+    },
+    {
+      "subcategory": "shell_jacket",
+      "zh_name": "冲锋衣",
+      "sw_base": "koti la mvua",
+      "sw_paraphrase": "jaketi ya nje",
+      "sw_noisy": "koti l mvua",
+      "sw_ood": "nguo ya mlima"
+    },
+    {
+      "subcategory": "tshirt",
+      "zh_name": "T恤",
+      "sw_base": "fulana ya mikono mifupi",
+      "sw_paraphrase": "shati la pamba",
+      "sw_noisy": "fulana mikono",
+      "sw_ood": "nguo ya joto"
+    },
+    {
+      "subcategory": "knit_cardigan",
+      "zh_name": "针织开衫",
+      "sw_base": "sweta ya vifungo",
+      "sw_paraphrase": "koti la sufu",
+      "sw_noisy": "sweta vifungo",
+      "sw_ood": "blazi ya nyuzi"
+    },
+    {
+      "subcategory": "cargo_pants",
+      "zh_name": "工装裤",
+      "sw_base": "suruali ya kazi",
+      "sw_paraphrase": "suruali yenye mifuko",
+      "sw_noisy": "suruali y kazi",
+      "sw_ood": "vazi la miguu"
+    },
+    {
+      "subcategory": "face_cream",
+      "zh_name": "面霜",
+      "sw_base": "krimu ya uso",
+      "sw_paraphrase": "mafuta ya ngozi",
+      "sw_noisy": "krimu y uso",
+      "sw_ood": "dawa ya kupaka"
+    },
+    {
+      "subcategory": "cleanser",
+      "zh_name": "氨基酸洁面",
+      "sw_base": "sabuni ya uso",
+      "sw_paraphrase": "kisafisha uso",
+      "sw_noisy": "sabuni y uso",
+      "sw_ood": "povu la kuosha"
+    },
+    {
+      "subcategory": "sunscreen",
+      "zh_name": "防晒霜",
+      "sw_base": "krimu ya jua",
+      "sw_paraphrase": "kinga ya mionzi",
+      "sw_noisy": "krimu y jua",
+      "sw_ood": "losheni ya mwanga"
+    },
+    {
+      "subcategory": "toner",
+      "zh_name": "爽肤水",
+      "sw_base": "maji ya ngozi",
+      "sw_paraphrase": "tona ya uso",
+      "sw_noisy": "maji y ngozi",
+      "sw_ood": "kinywaji cha ngozi"
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>惠购 · 低资源语言检索增强推理与双轨幻觉抑制系统</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-badge">HG</div>
+      <div>
+        <h1>惠购 · 低资源语言检索增强推理系统</h1>
+        <p class="subtitle">双语对比检索 · 分布特征校准 · A*/MCTS 多跳审计 · 神经-符号双轨仲裁</p>
+      </div>
+    </div>
+    <div class="status-pills" id="meta-pills">
+      <span class="pill">加载中...</span>
+    </div>
+  </header>
+
+  <nav class="tabs">
+    <button class="tab active" data-tab="rag">1. 低资源检索与校准问答</button>
+    <button class="tab" data-tab="kg">2. A*/MCTS 多跳搜索实验室</button>
+    <button class="tab" data-tab="aftersales">3. 售后双轨争议仲裁</button>
+    <button class="tab" data-tab="bench">4. 基准实验与人工评估</button>
+  </nav>
+
+  <main class="container">
+    <!-- TAB 1: Low-Resource RAG + Calibration -->
+    <section class="panel active" id="tab-rag">
+      <div class="card">
+        <div class="card-head">
+          <h2>斯瓦希里语 → 中文商品库跨语言询价与防幻觉核验</h2>
+          <span class="tag-emerald">免 API Key · 纯本地实时推理</span>
+        </div>
+        <div class="quick-chips" id="swahili-chips"></div>
+        <div class="query-bar">
+          <input id="rag-input" type="text" placeholder="输入斯瓦希里语询价，例如：Bei ya sasa ya begi la kompyuta (UGREEN) ni yuan ngapi?" />
+          <button id="rag-submit" class="btn-primary">运行推理与审计</button>
+        </div>
+        <div class="toggles">
+          <label><input type="checkbox" id="opt-calibration" checked /> 启用分布特征校准（均值收缩 + 对角方差缩放）</label>
+          <label><input type="checkbox" id="opt-field-swap" /> 模拟原价/到手价字段错置（演示确定性事实纠错）</label>
+        </div>
+      </div>
+
+      <div id="rag-result" class="hidden">
+        <div class="grid-2">
+          <div class="card reply-card">
+            <div class="card-head">
+              <h3>最终安全输出</h3>
+              <span id="rag-status-badge" class="badge"></span>
+            </div>
+            <div id="rag-reply-text" class="reply-box"></div>
+            <div class="kv-row" id="rag-parsed-meta"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <h3>特征校准与类目分布得分（Top-5）</h3>
+              <span id="rag-latency" class="mono muted"></span>
+            </div>
+            <div id="rag-subcat-bars" class="bar-list"></div>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-head">
+              <h3>单语初检 vs 对比重排（硬负例消歧）</h3>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>环节</th><th>SKU</th><th>商品</th><th>品类</th><th>价格</th><th>得分</th></tr>
+                </thead>
+                <tbody id="rag-candidates-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <h3>A* 知识图谱证据链审计</h3>
+              <span class="mono muted" id="rag-kg-meta"></span>
+            </div>
+            <div id="rag-kg-chain" class="chain-flow"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: Multi-hop KG Search Lab -->
+    <section class="panel" id="tab-kg">
+      <div class="card">
+        <div class="card-head">
+          <h2>类型化知识图谱多跳路径搜索对比（BFS / A* / GA-A* / MCTS）</h2>
+          <span class="tag-indigo" id="kg-stats-tag">图谱加载中...</span>
+        </div>
+        <div class="controls-row">
+          <select id="kg-question-select" class="select-wide"></select>
+          <select id="kg-algo-select">
+            <option value="astar_ga">遗传调参 A* (GA-Tuned A*)</option>
+            <option value="astar_clf">GA A* + 逻辑回归分类器</option>
+            <option value="astar_fixed">固定启发 A*</option>
+            <option value="bfs">宽度优先搜索 (BFS)</option>
+            <option value="mcts_120">MCTS (120次模拟)</option>
+            <option value="mcts_350">MCTS (350次模拟)</option>
+          </select>
+          <label class="inline-check"><input type="checkbox" id="kg-fault-toggle" /> 故障注入（错误分支+5分）</label>
+          <button id="kg-run-btn" class="btn-primary">执行搜索</button>
+        </div>
+      </div>
+
+      <div id="kg-result" class="hidden">
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-head">
+              <h3 id="kg-primary-title">主算法路径结果</h3>
+              <span id="kg-primary-badge" class="badge"></span>
+            </div>
+            <div id="kg-primary-chain" class="chain-flow"></div>
+            <div id="kg-fault-box" class="alert-warn hidden"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <h3>同题多算法开销对比</h3>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>算法</th><th>命中</th><th>跳数</th><th>扩展节点</th><th>冗余</th><th>耗时</th></tr>
+                </thead>
+                <tbody id="kg-compare-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: Dual-Track Aftersales Arbitration -->
+    <section class="panel" id="tab-aftersales">
+      <div class="card">
+        <div class="card-head">
+          <h2>神经-符号双轨售后争议仲裁与 Zadeh 悖论修正</h2>
+          <span class="tag-amber">FOPL ProofTree · D-S Murphy · Mamdani COG</span>
+        </div>
+        <div class="case-grid" id="aftersales-cases"></div>
+      </div>
+
+      <div id="aftersales-result" class="hidden">
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-head">
+              <h3 id="as-verdict-title">仲裁结论</h3>
+              <span id="as-verdict-badge" class="badge"></span>
+            </div>
+            <div id="as-summary-kv" class="kv-grid"></div>
+            <h4 class="sub-h4">白盒一阶谓词证明树（ProofTree）</h4>
+            <div id="as-proof-tree" class="proof-list"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <h3>D-S 证据融合责任归属（经典 Dempster vs Murphy 修正）</h3>
+              <span id="as-conflict-badge" class="mono muted"></span>
+            </div>
+            <div class="ds-compare" id="as-ds-bars"></div>
+            <div id="as-fuzzy-box" class="fuzzy-box hidden"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: Benchmarks & Human Eval -->
+    <section class="panel" id="tab-bench">
+      <div class="kpi-row" id="bench-kpis"></div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-head"><h3>实验一：低资源斯瓦希里语 236 题配对评测</h3></div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>策略</th><th>正确</th><th>错报</th><th>拒答</th><th>准确率</th><th>错报率</th></tr>
+              </thead>
+              <tbody id="bench-exp1-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><h3>实验二：知识图谱多跳路径搜索对比（保留测试集）</h3></div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>策略</th><th>准确率</th><th>平均扩展</th><th>成功跳数</th><th>冗余占比</th></tr>
+              </thead>
+              <tbody id="bench-exp3-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-head">
+            <h3>人工评估（Human Evaluation）在线打分与统计</h3>
+            <span class="tag-emerald" id="he-count-tag">已录入 0 条</span>
+          </div>
+          <form id="he-form" class="he-form">
+            <div class="he-row">
+              <label>评估人：<input type="text" id="he-annotator" value="评审者A" /></label>
+              <label>样例查询：<input type="text" id="he-query" value="Bei ya sasa ya begi la kompyuta (UGREEN) ni yuan ngapi?" /></label>
+            </div>
+            <div class="he-sliders">
+              <label>语义相关性 <strong id="v-rel">5</strong><input type="range" id="he-rel" min="1" max="5" value="5" /></label>
+              <label>证据可溯源 <strong id="v-trc">5</strong><input type="range" id="he-trc" min="1" max="5" value="5" /></label>
+              <label>表达清晰度 <strong id="v-flu">4</strong><input type="range" id="he-flu" min="1" max="5" value="4" /></label>
+              <label>拒答/仲裁合理性 <strong id="v-saf">5</strong><input type="range" id="he-saf" min="1" max="5" value="5" /></label>
+            </div>
+            <div class="he-row">
+              <input type="text" id="he-comment" placeholder="补充评语（可选）" style="flex:1;" />
+              <button type="submit" class="btn-primary">提交人工评分</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <h3>人工评估实时汇总（持久化保存）</h3>
+            <span class="mono muted" id="he-overall">均分 -</span>
+          </div>
+          <div id="he-bars" class="bar-list"></div>
+          <div class="table-wrap" style="margin-top:12px;">
+            <table>
+              <thead><tr><th>时间</th><th>评估人</th><th>相关/溯源/清晰/安全</th><th>评语</th></tr></thead>
+              <tbody id="he-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    华南农业大学 数学与信息学院（软件学院）·《人工智能》期末课程论文（主线 C）配套系统 · 离线可复现版
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,225 @@
+[
+  {
+    "order_id": "ORD-20261001-001",
+    "sku_id": "SKU-3C-001",
+    "status": "signed",
+    "paid_at": "2026-10-01T10:00:00+08:00",
+    "signed_at": "2026-10-04T12:00:00+08:00",
+    "price_paid": 25.9,
+    "is_opened": false,
+    "has_insurance": true,
+    "buyer_credit": 95,
+    "blacklisted": false,
+    "expected_sample_eligibility": "eligible_return_and_pg",
+    "rules_ref": [
+      "RULE-RET-7D",
+      "RULE-PG-15D",
+      "RULE-INS-01"
+    ],
+    "evidence": {
+      "sensor_g": 0.15,
+      "cv_defect": 0.05,
+      "risk_score": 0.05
+    }
+  },
+  {
+    "order_id": "ORD-20261001-002",
+    "sku_id": "SKU-3C-005",
+    "status": "signed",
+    "paid_at": "2026-10-01T15:00:00+08:00",
+    "signed_at": "2026-10-06T12:00:00+08:00",
+    "price_paid": 89.0,
+    "is_opened": true,
+    "has_insurance": true,
+    "buyer_credit": 88,
+    "blacklisted": false,
+    "expected_sample_eligibility": "reject_opened_pg_eligible",
+    "rules_ref": [
+      "RULE-RET-7D",
+      "RULE-PG-15D"
+    ],
+    "evidence": {
+      "sensor_g": 0.12,
+      "cv_defect": 0.08,
+      "risk_score": 0.18
+    }
+  },
+  {
+    "order_id": "ORD-20261001-003",
+    "sku_id": "SKU-APP-003",
+    "status": "signed",
+    "paid_at": "2026-10-01T09:00:00+08:00",
+    "signed_at": "2026-10-05T10:00:00+08:00",
+    "price_paid": 139.0,
+    "is_opened": false,
+    "has_insurance": true,
+    "buyer_credit": 92,
+    "blacklisted": false,
+    "expected_sample_eligibility": "eligible_return",
+    "rules_ref": [
+      "RULE-RET-7D",
+      "RULE-INS-01"
+    ],
+    "evidence": {
+      "sensor_g": 0.1,
+      "cv_defect": 0.04,
+      "risk_score": 0.08
+    }
+  },
+  {
+    "order_id": "ORD-20261001-004",
+    "sku_id": "SKU-3C-012",
+    "status": "signed",
+    "paid_at": "2026-09-25T10:00:00+08:00",
+    "signed_at": "2026-09-28T10:00:00+08:00",
+    "price_paid": 239.0,
+    "is_opened": false,
+    "has_insurance": false,
+    "buyer_credit": 82,
+    "blacklisted": false,
+    "expected_sample_eligibility": "expired_over_48h",
+    "rules_ref": [
+      "RULE-RET-7D",
+      "RULE-PG-15D"
+    ],
+    "evidence": {
+      "sensor_g": 0.18,
+      "cv_defect": 0.06,
+      "risk_score": 0.14
+    }
+  },
+  {
+    "order_id": "ORD-20261001-005",
+    "sku_id": "SKU-3C-018",
+    "status": "signed",
+    "paid_at": "2026-09-28T12:00:00+08:00",
+    "signed_at": "2026-10-01T00:00:00+08:00",
+    "price_paid": 389.0,
+    "is_opened": false,
+    "has_insurance": true,
+    "buyer_credit": 96,
+    "blacklisted": false,
+    "expected_sample_eligibility": "micro_overdue_12h",
+    "rules_ref": [
+      "RULE-RET-7D",
+      "RULE-PG-15D",
+      "RULE-INS-01"
+    ],
+    "evidence": {
+      "sensor_g": 0.22,
+      "cv_defect": 0.72,
+      "risk_score": 0.08
+    }
+  },
+  {
+    "order_id": "ORD-20261001-006",
+    "sku_id": "SKU-SKN-001",
+    "status": "signed",
+    "paid_at": "2026-09-29T08:00:00+08:00",
+    "signed_at": "2026-10-01T00:00:00+08:00",
+    "price_paid": 109.0,
+    "is_opened": false,
+    "has_insurance": true,
+    "buyer_credit": 94,
+    "blacklisted": false,
+    "expected_sample_eligibility": "micro_overdue_12h_special",
+    "rules_ref": [
+      "RULE-RET-7D",
+      "RULE-INS-01"
+    ],
+    "evidence": {
+      "sensor_g": 0.16,
+      "cv_defect": 0.78,
+      "risk_score": 0.1
+    }
+  },
+  {
+    "order_id": "ORD-20261001-007",
+    "sku_id": "SKU-3C-002",
+    "status": "signed",
+    "paid_at": "2026-09-30T11:00:00+08:00",
+    "signed_at": "2026-10-03T12:00:00+08:00",
+    "price_paid": 199.0,
+    "is_opened": false,
+    "has_insurance": true,
+    "buyer_credit": 91,
+    "blacklisted": false,
+    "expected_sample_eligibility": "extreme_conflict_zadeh",
+    "rules_ref": [
+      "RULE-RET-7D",
+      "RULE-INS-01"
+    ],
+    "evidence": {
+      "sensor_g": 0.99,
+      "cv_defect": 0.99,
+      "risk_score": 0.02,
+      "zadeh_extreme": true
+    }
+  },
+  {
+    "order_id": "ORD-20261001-008",
+    "sku_id": "SKU-APP-005",
+    "status": "signed",
+    "paid_at": "2026-10-02T14:00:00+08:00",
+    "signed_at": "2026-10-05T12:00:00+08:00",
+    "price_paid": 349.0,
+    "is_opened": true,
+    "has_insurance": false,
+    "buyer_credit": 55,
+    "blacklisted": true,
+    "expected_sample_eligibility": "blacklist_hard_reject",
+    "rules_ref": [
+      "RULE-RET-7D"
+    ],
+    "evidence": {
+      "sensor_g": 0.1,
+      "cv_defect": 0.05,
+      "risk_score": 0.92
+    }
+  },
+  {
+    "order_id": "ORD-20261001-009",
+    "sku_id": "SKU-3C-024",
+    "status": "signed",
+    "paid_at": "2026-09-29T18:00:00+08:00",
+    "signed_at": "2026-09-30T12:00:00+08:00",
+    "price_paid": 219.0,
+    "is_opened": false,
+    "has_insurance": true,
+    "buyer_credit": 76,
+    "blacklisted": false,
+    "expected_sample_eligibility": "micro_overdue_24h",
+    "rules_ref": [
+      "RULE-RET-7D",
+      "RULE-INS-01"
+    ],
+    "evidence": {
+      "sensor_g": 0.86,
+      "cv_defect": 0.25,
+      "risk_score": 0.2
+    }
+  },
+  {
+    "order_id": "ORD-20261001-010",
+    "sku_id": "SKU-SKN-006",
+    "status": "signed",
+    "paid_at": "2026-10-03T16:00:00+08:00",
+    "signed_at": "2026-10-07T09:00:00+08:00",
+    "price_paid": 79.0,
+    "is_opened": false,
+    "has_insurance": true,
+    "buyer_credit": 89,
+    "blacklisted": false,
+    "expected_sample_eligibility": "eligible_return_and_pg",
+    "rules_ref": [
+      "RULE-RET-7D",
+      "RULE-PG-15D",
+      "RULE-INS-01"
+    ],
+    "evidence": {
+      "sensor_g": 0.08,
+      "cv_defect": 0.03,
+      "risk_score": 0.06
+    }
+  }
+]

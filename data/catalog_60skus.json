@@ -1,0 +1,962 @@
+[
+  {
+    "sku_id": "SKU-3C-001",
+    "brand": "UGREEN",
+    "subcategory": "laptop_bag",
+    "subcategory_zh": "笔记本电脑包",
+    "parent_category": "3c",
+    "parent_category_zh": "3C数码",
+    "title": "绿联15.6寸防震笔记本电脑包",
+    "original_price": 25.9,
+    "final_price": 15.9,
+    "stock": 180,
+    "specs": {
+      "screen_size": 15.6,
+      "weight_g": 410
+    }
+  },
+  {
+    "sku_id": "SKU-3C-002",
+    "brand": "UGREEN",
+    "subcategory": "gan_charger",
+    "subcategory_zh": "氮化镓充电器",
+    "parent_category": "3c",
+    "parent_category_zh": "3C数码",
+    "title": "绿联100W氮化镓四口充电器",
+    "original_price": 249.0,
+    "final_price": 199.0,
+    "stock": 110,
+    "specs": {
+      "power_w": 100,
+      "ports": 4
+    }
+  },
+  {
+    "sku_id": "SKU-3C-003",
+    "brand": "UGREEN",
+    "subcategory": "docking_station",
+    "subcategory_zh": "拓展坞",
+    "parent_category": "3c",
+    "parent_category_zh": "3C数码",
+    "title": "绿联十合一Type-C拓展坞",
+    "original_price": 229.0,
+    "final_price": 179.0,
+    "stock": 95,
+    "specs": {
+      "ports": 10,
+      "power_w": 100
+    }
+  },
+  {
+    "sku_id": "SKU-3C-004",
+    "brand": "UGREEN",
+    "subcategory": "usb_cable",
+    "subcategory_zh": "快充数据线",
+    "parent_category": "3c",
+    "parent_category_zh": "3C数码",
+    "title": "绿联240W编织快充数据线2m",
+    "original_price": 49.0,
+    "final_price": 35.0,
+    "stock": 260,
+    "specs": {
+      "length_m": 2.0,
+      "power_w": 240
+    }
+  },
+  {
+    "sku_id": "SKU-3C-005",
+    "brand": "Baseus",
+    "subcategory": "gan_charger",
+    "subcategory_zh": "氮化镓充电器",
+    "parent_category": "3c",
+    "parent_category_zh": "3C数码",
+    "title": "倍思65W氮化镓快充头",
+    "original_price": 99.0,
+    "final_price": 79.0,
+    "stock": 140,
+    "specs": {
+      "power_w": 65,
+      "ports": 3
+    }
+  },
+  {
+    "sku_id": "SKU-3C-006",
+    "brand": "Baseus",
+    "subcategory": "docking_station",
+    "subcategory_zh": "拓展坞",
+    "parent_category": "3c",
+    "parent_category_zh": "3C数码",
+    "title": "倍思八合一金属拓展坞",
+    "original_price": 199.0,
+    "final_price": 149.0,
+    "stock": 82,
+    "specs": {
+      "ports": 8,
+      "power_w": 100
+    }
+  },
+  {
+    "sku_id": "SKU-3C-007",
+    "brand": "Baseus",
+    "subcategory": "anc_headphone",
+    "subcategory_zh": "头戴式降噪耳机",
+    "parent_category": "3c",
+    "parent_category_zh": "3C数码",
+    "title": "倍思Bowie主动降噪头戴耳机",
+    "original_price": 199.0,
+    "final_price": 159.0,
+    "stock": 74,
+    "specs": {
+      "battery_h": 50,
+      "noise_db": 43
+    }
+  },
+  {
+    "sku_id": "SKU-3C-008",
+    "brand": "Baseus",
+    "subcategory": "power_bank",
+    "subcategory_zh": "移动电源",
+    "parent_category": "3c",
+    "parent_category_zh": "3C数码",
+    "title": "倍思20000mAh数显移动电源",
+    "original_price": 139.0,
+    "final_price": 109.0,
+    "stock": 125,
+    "specs": {
+      "capacity_mah": 20000,
+      "power_w": 65
+    }
+  },
+  {
+    "sku_id": "SKU-3C-009",
+    "brand": "Anker",
+    "subcategory": "gan_charger",
+    "subcategory_zh": "氮化镓充电器",
+    "parent_category": "3c",
+    "parent_category_zh": "3C数码",
+    "title": "安克30W迷你氮化镓充电器",
+    "original_price": 55.0,
+    "final_price": 35.0,
+    "stock": 150,
+    "specs": {
+      "power_w": 30,
+      "ports": 1
+    }
+  },
+  {
+    "sku_id": "SKU-3C-010",
+    "brand": "Anker",
+    "subcategory": "power_bank",
+    "subcategory_zh": "移动电源",
+    "parent_category": "3c",
+    "parent_category_zh": "3C数码",
+    "title": "安克10000mAh磁吸移动电源",
+    "original_price": 199.0,
+    "final_price": 169.0,
+    "stock": 68,
+    "specs": {
+      "capacity_mah": 10000,
+      "power_w": 30
+    }
+  },
+  {
+    "sku_id": "SKU-3C-011",
+    "brand": "Anker",
+    "subcategory": "usb_cable",
+    "subcategory_zh": "快充数据线",
+    "parent_category": "3c",
+    "parent_category_zh": "3C数码",
+    "title": "安克100W液态硅胶数据线1.5m",
+    "original_price": 69.0,
+    "final_price": 49.0,
+    "stock": 210,
+    "specs": {
+      "length_m": 1.5,
+      "power_w": 100
+    }
+  },
+  {
+    "sku_id": "SKU-3C-012",
+    "brand": "Edifier",
+    "subcategory": "anc_headphone",
+    "subcategory_zh": "头戴式降噪耳机",
+    "parent_category": "3c",
+    "parent_category_zh": "3C数码",
+    "title": "漫步者W820NB头戴式降噪耳机",
+    "original_price": 299.0,
+    "final_price": 239.0,
+    "stock": 92,
+    "specs": {
+      "battery_h": 49,
+      "noise_db": 43
+    }
+  },
+  {
+    "sku_id": "SKU-3C-013",
+    "brand": "Edifier",
+    "subcategory": "wireless_mouse",
+    "subcategory_zh": "无线鼠标",
+    "parent_category": "3c",
+    "parent_category_zh": "3C数码",
+    "title": "漫步者G3M双模轻量化无线鼠标",
+    "original_price": 189.0,
+    "final_price": 149.0,
+    "stock": 60,
+    "specs": {
+      "dpi": 26000,
+      "weight_g": 63
+    }
+  },
+  {
+    "sku_id": "SKU-3C-014",
+    "brand": "TOMTOC",
+    "subcategory": "laptop_bag",
+    "subcategory_zh": "笔记本电脑包",
+    "parent_category": "3c",
+    "parent_category_zh": "3C数码",
+    "title": "TOMTOC 17.3寸防震游戏本电脑包",
+    "original_price": 39.9,
+    "final_price": 29.9,
+    "stock": 55,
+    "specs": {
+      "screen_size": 17.3,
+      "weight_g": 680
+    }
+  },
+  {
+    "sku_id": "SKU-3C-015",
+    "brand": "wiwu",
+    "subcategory": "laptop_bag",
+    "subcategory_zh": "笔记本电脑包",
+    "parent_category": "3c",
+    "parent_category_zh": "3C数码",
+    "title": "WIWU 14寸防水内胆电脑包",
+    "original_price": 29.0,
+    "final_price": 19.9,
+    "stock": 130,
+    "specs": {
+      "screen_size": 14.0,
+      "weight_g": 360
+    }
+  },
+  {
+    "sku_id": "SKU-3C-016",
+    "brand": "Targus",
+    "subcategory": "laptop_bag",
+    "subcategory_zh": "笔记本电脑包",
+    "parent_category": "3c",
+    "parent_category_zh": "3C数码",
+    "title": "泰格斯16寸商务通勤电脑包",
+    "original_price": 189.0,
+    "final_price": 145.0,
+    "stock": 48,
+    "specs": {
+      "screen_size": 16.0,
+      "weight_g": 790
+    }
+  },
+  {
+    "sku_id": "SKU-3C-017",
+    "brand": "Incase",
+    "subcategory": "laptop_bag",
+    "subcategory_zh": "笔记本电脑包",
+    "parent_category": "3c",
+    "parent_category_zh": "3C数码",
+    "title": "Incase 13.3寸轻薄保护电脑包",
+    "original_price": 159.0,
+    "final_price": 119.0,
+    "stock": 66,
+    "specs": {
+      "screen_size": 13.3,
+      "weight_g": 340
+    }
+  },
+  {
+    "sku_id": "SKU-3C-018",
+    "brand": "Keychron",
+    "subcategory": "mech_keyboard",
+    "subcategory_zh": "机械键盘",
+    "parent_category": "3c",
+    "parent_category_zh": "3C数码",
+    "title": "Keychron K2无线机械键盘84键",
+    "original_price": 429.0,
+    "final_price": 369.0,
+    "stock": 45,
+    "specs": {
+      "keys": 84,
+      "weight_g": 794
+    }
+  },
+  {
+    "sku_id": "SKU-3C-019",
+    "brand": "VGN",
+    "subcategory": "mech_keyboard",
+    "subcategory_zh": "机械键盘",
+    "parent_category": "3c",
+    "parent_category_zh": "3C数码",
+    "title": "VGN S99三模客制化机械键盘",
+    "original_price": 359.0,
+    "final_price": 299.0,
+    "stock": 58,
+    "specs": {
+      "keys": 99,
+      "weight_g": 1150
+    }
+  },
+  {
+    "sku_id": "SKU-3C-020",
+    "brand": "RK",
+    "subcategory": "mech_keyboard",
+    "subcategory_zh": "机械键盘",
+    "parent_category": "3c",
+    "parent_category_zh": "3C数码",
+    "title": "RK R65热插拔紧凑机械键盘",
+    "original_price": 219.0,
+    "final_price": 179.0,
+    "stock": 88,
+    "specs": {
+      "keys": 65,
+      "weight_g": 640
+    }
+  },
+  {
+    "sku_id": "SKU-3C-021",
+    "brand": "Akko",
+    "subcategory": "mech_keyboard",
+    "subcategory_zh": "机械键盘",
+    "parent_category": "3c",
+    "parent_category_zh": "3C数码",
+    "title": "Akko 5108B全尺寸机械键盘",
+    "original_price": 399.0,
+    "final_price": 329.0,
+    "stock": 42,
+    "specs": {
+      "keys": 108,
+      "weight_g": 1240
+    }
+  },
+  {
+    "sku_id": "SKU-3C-022",
+    "brand": "Sony",
+    "subcategory": "anc_headphone",
+    "subcategory_zh": "头戴式降噪耳机",
+    "parent_category": "3c",
+    "parent_category_zh": "3C数码",
+    "title": "索尼WH-CH720N无线降噪耳机",
+    "original_price": 699.0,
+    "final_price": 549.0,
+    "stock": 35,
+    "specs": {
+      "battery_h": 35,
+      "noise_db": 45
+    }
+  },
+  {
+    "sku_id": "SKU-3C-023",
+    "brand": "Soundcore",
+    "subcategory": "anc_headphone",
+    "subcategory_zh": "头戴式降噪耳机",
+    "parent_category": "3c",
+    "parent_category_zh": "3C数码",
+    "title": "声阔Space One头戴降噪耳机",
+    "original_price": 499.0,
+    "final_price": 399.0,
+    "stock": 52,
+    "specs": {
+      "battery_h": 55,
+      "noise_db": 48
+    }
+  },
+  {
+    "sku_id": "SKU-3C-024",
+    "brand": "Cuktech",
+    "subcategory": "power_bank",
+    "subcategory_zh": "移动电源",
+    "parent_category": "3c",
+    "parent_category_zh": "3C数码",
+    "title": "酷态科15号20000mAh移动电源",
+    "original_price": 269.0,
+    "final_price": 219.0,
+    "stock": 64,
+    "specs": {
+      "capacity_mah": 20000,
+      "power_w": 100
+    }
+  },
+  {
+    "sku_id": "SKU-3C-025",
+    "brand": "Romoss",
+    "subcategory": "power_bank",
+    "subcategory_zh": "移动电源",
+    "parent_category": "3c",
+    "parent_category_zh": "3C数码",
+    "title": "罗马仕30000mAh大容量充电宝",
+    "original_price": 119.0,
+    "final_price": 89.0,
+    "stock": 145,
+    "specs": {
+      "capacity_mah": 30000,
+      "power_w": 22
+    }
+  },
+  {
+    "sku_id": "SKU-3C-026",
+    "brand": "Sharge",
+    "subcategory": "power_bank",
+    "subcategory_zh": "移动电源",
+    "parent_category": "3c",
+    "parent_category_zh": "3C数码",
+    "title": "闪极随行10000mAh快充移动电源",
+    "original_price": 179.0,
+    "final_price": 139.0,
+    "stock": 50,
+    "specs": {
+      "capacity_mah": 10000,
+      "power_w": 35
+    }
+  },
+  {
+    "sku_id": "SKU-3C-027",
+    "brand": "Hagibis",
+    "subcategory": "docking_station",
+    "subcategory_zh": "拓展坞",
+    "parent_category": "3c",
+    "parent_category_zh": "3C数码",
+    "title": "海备思6合1便携拓展坞",
+    "original_price": 129.0,
+    "final_price": 89.0,
+    "stock": 108,
+    "specs": {
+      "ports": 6,
+      "power_w": 85
+    }
+  },
+  {
+    "sku_id": "SKU-3C-028",
+    "brand": "Alogic",
+    "subcategory": "docking_station",
+    "subcategory_zh": "拓展坞",
+    "parent_category": "3c",
+    "parent_category_zh": "3C数码",
+    "title": "Alogic 12合1桌面扩展坞",
+    "original_price": 369.0,
+    "final_price": 289.0,
+    "stock": 27,
+    "specs": {
+      "ports": 12,
+      "power_w": 100
+    }
+  },
+  {
+    "sku_id": "SKU-3C-029",
+    "brand": "Logitech",
+    "subcategory": "wireless_mouse",
+    "subcategory_zh": "无线鼠标",
+    "parent_category": "3c",
+    "parent_category_zh": "3C数码",
+    "title": "罗技G304轻量化无线鼠标",
+    "original_price": 229.0,
+    "final_price": 179.0,
+    "stock": 160,
+    "specs": {
+      "dpi": 12000,
+      "weight_g": 99
+    }
+  },
+  {
+    "sku_id": "SKU-3C-030",
+    "brand": "Razer",
+    "subcategory": "wireless_mouse",
+    "subcategory_zh": "无线鼠标",
+    "parent_category": "3c",
+    "parent_category_zh": "3C数码",
+    "title": "雷蛇八岐大蛇V2无线鼠标",
+    "original_price": 299.0,
+    "final_price": 229.0,
+    "stock": 72,
+    "specs": {
+      "dpi": 18000,
+      "weight_g": 60
+    }
+  },
+  {
+    "sku_id": "SKU-3C-031",
+    "brand": "MCHOSE",
+    "subcategory": "wireless_mouse",
+    "subcategory_zh": "无线鼠标",
+    "parent_category": "3c",
+    "parent_category_zh": "3C数码",
+    "title": "迈从A5三模游戏无线鼠标",
+    "original_price": 149.0,
+    "final_price": 119.0,
+    "stock": 96,
+    "specs": {
+      "dpi": 26000,
+      "weight_g": 59
+    }
+  },
+  {
+    "sku_id": "SKU-3C-032",
+    "brand": "Belkin",
+    "subcategory": "usb_cable",
+    "subcategory_zh": "快充数据线",
+    "parent_category": "3c",
+    "parent_category_zh": "3C数码",
+    "title": "贝尔金60W双头C口数据线1m",
+    "original_price": 79.0,
+    "final_price": 59.0,
+    "stock": 112,
+    "specs": {
+      "length_m": 1.0,
+      "power_w": 60
+    }
+  },
+  {
+    "sku_id": "SKU-3C-033",
+    "brand": "NativeUnion",
+    "subcategory": "gan_charger",
+    "subcategory_zh": "氮化镓充电器",
+    "parent_category": "3c",
+    "parent_category_zh": "3C数码",
+    "title": "NativeUnion 45W双口氮化镓充电器",
+    "original_price": 189.0,
+    "final_price": 149.0,
+    "stock": 41,
+    "specs": {
+      "power_w": 45,
+      "ports": 2
+    }
+  },
+  {
+    "sku_id": "SKU-3C-034",
+    "brand": "Satechi",
+    "subcategory": "gan_charger",
+    "subcategory_zh": "氮化镓充电器",
+    "parent_category": "3c",
+    "parent_category_zh": "3C数码",
+    "title": "Satechi 140W桌面氮化镓充电器",
+    "original_price": 459.0,
+    "final_price": 389.0,
+    "stock": 29,
+    "specs": {
+      "power_w": 140,
+      "ports": 4
+    }
+  },
+  {
+    "sku_id": "SKU-3C-035",
+    "brand": "JSAUX",
+    "subcategory": "laptop_bag",
+    "subcategory_zh": "笔记本电脑包",
+    "parent_category": "3c",
+    "parent_category_zh": "3C数码",
+    "title": "JSAUX 15.6寸双肩防泼水电脑包",
+    "original_price": 149.0,
+    "final_price": 109.0,
+    "stock": 84,
+    "specs": {
+      "screen_size": 15.6,
+      "weight_g": 620
+    }
+  },
+  {
+    "sku_id": "SKU-APP-001",
+    "brand": "Uniqlo",
+    "subcategory": "tshirt",
+    "subcategory_zh": "T恤",
+    "parent_category": "apparel",
+    "parent_category_zh": "服饰鞋包",
+    "title": "优衣库U系列重磅纯棉圆领T恤",
+    "original_price": 99.0,
+    "final_price": 79.0,
+    "stock": 240,
+    "specs": {
+      "fabric_gsm": 240,
+      "cotton_pct": 100
+    }
+  },
+  {
+    "sku_id": "SKU-APP-002",
+    "brand": "Uniqlo",
+    "subcategory": "knit_cardigan",
+    "subcategory_zh": "针织开衫",
+    "parent_category": "apparel",
+    "parent_category_zh": "服饰鞋包",
+    "title": "优衣库美利奴羊毛针织开衫",
+    "original_price": 249.0,
+    "final_price": 199.0,
+    "stock": 118,
+    "specs": {
+      "wool_pct": 55,
+      "weight_g": 360
+    }
+  },
+  {
+    "sku_id": "SKU-APP-003",
+    "brand": "Pelliot",
+    "subcategory": "hoodie",
+    "subcategory_zh": "卫衣",
+    "parent_category": "apparel",
+    "parent_category_zh": "服饰鞋包",
+    "title": "伯希和抓绒加厚连帽卫衣",
+    "original_price": 189.0,
+    "final_price": 139.0,
+    "stock": 95,
+    "specs": {
+      "fabric_gsm": 380,
+      "cotton_pct": 72
+    }
+  },
+  {
+    "sku_id": "SKU-APP-004",
+    "brand": "Camel",
+    "subcategory": "hoodie",
+    "subcategory_zh": "卫衣",
+    "parent_category": "apparel",
+    "parent_category_zh": "服饰鞋包",
+    "title": "骆驼重磅纯棉复古连帽卫衣",
+    "original_price": 199.0,
+    "final_price": 159.0,
+    "stock": 130,
+    "specs": {
+      "fabric_gsm": 420,
+      "cotton_pct": 95
+    }
+  },
+  {
+    "sku_id": "SKU-APP-005",
+    "brand": "Camel",
+    "subcategory": "shell_jacket",
+    "subcategory_zh": "冲锋衣",
+    "parent_category": "apparel",
+    "parent_category_zh": "服饰鞋包",
+    "title": "骆驼三合一防风防水冲锋衣",
+    "original_price": 459.0,
+    "final_price": 349.0,
+    "stock": 82,
+    "specs": {
+      "waterproof_mm": 15000,
+      "weight_g": 680
+    }
+  },
+  {
+    "sku_id": "SKU-APP-006",
+    "brand": "Kailas",
+    "subcategory": "shell_jacket",
+    "subcategory_zh": "冲锋衣",
+    "parent_category": "apparel",
+    "parent_category_zh": "服饰鞋包",
+    "title": "凯乐石轻量徒步硬壳冲锋衣",
+    "original_price": 899.0,
+    "final_price": 729.0,
+    "stock": 33,
+    "specs": {
+      "waterproof_mm": 20000,
+      "weight_g": 410
+    }
+  },
+  {
+    "sku_id": "SKU-APP-007",
+    "brand": "Toread",
+    "subcategory": "shell_jacket",
+    "subcategory_zh": "冲锋衣",
+    "parent_category": "apparel",
+    "parent_category_zh": "服饰鞋包",
+    "title": "探路者透气户外防泼水冲锋衣",
+    "original_price": 399.0,
+    "final_price": 299.0,
+    "stock": 71,
+    "specs": {
+      "waterproof_mm": 10000,
+      "weight_g": 540
+    }
+  },
+  {
+    "sku_id": "SKU-APP-008",
+    "brand": "NorthFace",
+    "subcategory": "shell_jacket",
+    "subcategory_zh": "冲锋衣",
+    "parent_category": "apparel",
+    "parent_category_zh": "服饰鞋包",
+    "title": "北面DryVent经典防水冲锋衣",
+    "original_price": 1199.0,
+    "final_price": 959.0,
+    "stock": 24,
+    "specs": {
+      "waterproof_mm": 18000,
+      "weight_g": 520
+    }
+  },
+  {
+    "sku_id": "SKU-APP-009",
+    "brand": "Decathlon",
+    "subcategory": "tshirt",
+    "subcategory_zh": "T恤",
+    "parent_category": "apparel",
+    "parent_category_zh": "服饰鞋包",
+    "title": "迪卡侬透气速干运动T恤",
+    "original_price": 69.0,
+    "final_price": 49.0,
+    "stock": 210,
+    "specs": {
+      "fabric_gsm": 170,
+      "cotton_pct": 82
+    }
+  },
+  {
+    "sku_id": "SKU-APP-010",
+    "brand": "Carhartt",
+    "subcategory": "tshirt",
+    "subcategory_zh": "T恤",
+    "parent_category": "apparel",
+    "parent_category_zh": "服饰鞋包",
+    "title": "Carhartt K87重磅口袋T恤",
+    "original_price": 169.0,
+    "final_price": 129.0,
+    "stock": 91,
+    "specs": {
+      "fabric_gsm": 265,
+      "cotton_pct": 100
+    }
+  },
+  {
+    "sku_id": "SKU-APP-011",
+    "brand": "Champion",
+    "subcategory": "hoodie",
+    "subcategory_zh": "卫衣",
+    "parent_category": "apparel",
+    "parent_category_zh": "服饰鞋包",
+    "title": "冠军基础款刺绣连帽卫衣",
+    "original_price": 299.0,
+    "final_price": 239.0,
+    "stock": 62,
+    "specs": {
+      "fabric_gsm": 360,
+      "cotton_pct": 85
+    }
+  },
+  {
+    "sku_id": "SKU-APP-012",
+    "brand": "MUJI",
+    "subcategory": "knit_cardigan",
+    "subcategory_zh": "针织开衫",
+    "parent_category": "apparel",
+    "parent_category_zh": "服饰鞋包",
+    "title": "无印良品棉混纺基础针织开衫",
+    "original_price": 229.0,
+    "final_price": 179.0,
+    "stock": 86,
+    "specs": {
+      "wool_pct": 20,
+      "weight_g": 340
+    }
+  },
+  {
+    "sku_id": "SKU-APP-013",
+    "brand": "COS",
+    "subcategory": "knit_cardigan",
+    "subcategory_zh": "针织开衫",
+    "parent_category": "apparel",
+    "parent_category_zh": "服饰鞋包",
+    "title": "COS极简宽松罗纹针织开衫",
+    "original_price": 490.0,
+    "final_price": 379.0,
+    "stock": 31,
+    "specs": {
+      "wool_pct": 60,
+      "weight_g": 470
+    }
+  },
+  {
+    "sku_id": "SKU-APP-014",
+    "brand": "Dickies",
+    "subcategory": "cargo_pants",
+    "subcategory_zh": "工装裤",
+    "parent_category": "apparel",
+    "parent_category_zh": "服饰鞋包",
+    "title": "Dickies 874多口袋直筒工装裤",
+    "original_price": 259.0,
+    "final_price": 199.0,
+    "stock": 105,
+    "specs": {
+      "pockets": 6,
+      "cotton_pct": 65
+    }
+  },
+  {
+    "sku_id": "SKU-APP-015",
+    "brand": "Gramicci",
+    "subcategory": "cargo_pants",
+    "subcategory_zh": "工装裤",
+    "parent_category": "apparel",
+    "parent_category_zh": "服饰鞋包",
+    "title": "Gramicci户外宽松束脚工装裤",
+    "original_price": 429.0,
+    "final_price": 339.0,
+    "stock": 49,
+    "specs": {
+      "pockets": 6,
+      "cotton_pct": 92
+    }
+  },
+  {
+    "sku_id": "SKU-APP-016",
+    "brand": "Lee",
+    "subcategory": "cargo_pants",
+    "subcategory_zh": "工装裤",
+    "parent_category": "apparel",
+    "parent_category_zh": "服饰鞋包",
+    "title": "Lee水洗耐磨直筒工装裤",
+    "original_price": 319.0,
+    "final_price": 249.0,
+    "stock": 74,
+    "specs": {
+      "pockets": 7,
+      "cotton_pct": 96
+    }
+  },
+  {
+    "sku_id": "SKU-SKN-001",
+    "brand": "CeraVe",
+    "subcategory": "face_cream",
+    "subcategory_zh": "面霜",
+    "parent_category": "skincare",
+    "parent_category_zh": "美妆个护",
+    "title": "适乐肤神经酰胺修护保湿面霜",
+    "original_price": 139.0,
+    "final_price": 109.0,
+    "stock": 140,
+    "specs": {
+      "volume_ml": 85,
+      "ceramide_pct": 3
+    }
+  },
+  {
+    "sku_id": "SKU-SKN-002",
+    "brand": "CeraVe",
+    "subcategory": "cleanser",
+    "subcategory_zh": "氨基酸洁面",
+    "parent_category": "skincare",
+    "parent_category_zh": "美妆个护",
+    "title": "适乐肤水润温和氨基酸洁面",
+    "original_price": 59.0,
+    "final_price": 45.0,
+    "stock": 165,
+    "specs": {
+      "volume_ml": 150,
+      "ph_value": 5.5
+    }
+  },
+  {
+    "sku_id": "SKU-SKN-003",
+    "brand": "LaRoche",
+    "subcategory": "face_cream",
+    "subcategory_zh": "面霜",
+    "parent_category": "skincare",
+    "parent_category_zh": "美妆个护",
+    "title": "理肤泉B5多效修护保湿面霜",
+    "original_price": 159.0,
+    "final_price": 129.0,
+    "stock": 112,
+    "specs": {
+      "volume_ml": 40,
+      "ceramide_pct": 4
+    }
+  },
+  {
+    "sku_id": "SKU-SKN-004",
+    "brand": "Winona",
+    "subcategory": "face_cream",
+    "subcategory_zh": "面霜",
+    "parent_category": "skincare",
+    "parent_category_zh": "美妆个护",
+    "title": "薇诺娜特护修护保湿面霜",
+    "original_price": 199.0,
+    "final_price": 159.0,
+    "stock": 98,
+    "specs": {
+      "volume_ml": 50,
+      "ceramide_pct": 5
+    }
+  },
+  {
+    "sku_id": "SKU-SKN-005",
+    "brand": "Freeplus",
+    "subcategory": "cleanser",
+    "subcategory_zh": "氨基酸洁面",
+    "parent_category": "skincare",
+    "parent_category_zh": "美妆个护",
+    "title": "芙丽芳丝净润氨基酸洁面乳",
+    "original_price": 129.0,
+    "final_price": 99.0,
+    "stock": 185,
+    "specs": {
+      "volume_ml": 100,
+      "ph_value": 5.8
+    }
+  },
+  {
+    "sku_id": "SKU-SKN-006",
+    "brand": "Mistine",
+    "subcategory": "sunscreen",
+    "subcategory_zh": "防晒霜",
+    "parent_category": "skincare",
+    "parent_category_zh": "美妆个护",
+    "title": "蜜丝婷小黄帽清爽防晒霜SPF50",
+    "original_price": 79.0,
+    "final_price": 59.0,
+    "stock": 220,
+    "specs": {
+      "volume_ml": 40,
+      "spf": 50
+    }
+  },
+  {
+    "sku_id": "SKU-SKN-007",
+    "brand": "Anessa",
+    "subcategory": "sunscreen",
+    "subcategory_zh": "防晒霜",
+    "parent_category": "skincare",
+    "parent_category_zh": "美妆个护",
+    "title": "安热沙小金瓶防水防晒霜SPF50+",
+    "original_price": 219.0,
+    "final_price": 179.0,
+    "stock": 77,
+    "specs": {
+      "volume_ml": 60,
+      "spf": 50
+    }
+  },
+  {
+    "sku_id": "SKU-SKN-008",
+    "brand": "HadaLabo",
+    "subcategory": "toner",
+    "subcategory_zh": "爽肤水",
+    "parent_category": "skincare",
+    "parent_category_zh": "美妆个护",
+    "title": "肌研极润保湿透明质酸爽肤水",
+    "original_price": 89.0,
+    "final_price": 65.0,
+    "stock": 154,
+    "specs": {
+      "volume_ml": 170,
+      "alcohol_free": "是"
+    }
+  },
+  {
+    "sku_id": "SKU-SKN-009",
+    "brand": "KiehlS",
+    "subcategory": "toner",
+    "subcategory_zh": "爽肤水",
+    "parent_category": "skincare",
+    "parent_category_zh": "美妆个护",
+    "title": "科颜氏金盏花舒缓植萃爽肤水",
+    "original_price": 329.0,
+    "final_price": 259.0,
+    "stock": 58,
+    "specs": {
+      "volume_ml": 250,
+      "alcohol_free": "是"
+    }
+  }
+]

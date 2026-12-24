@@ -1,0 +1,4248 @@
+{
+  "total": 237,
+  "splits": {
+    "train": 141,
+    "val": 53,
+    "test": 43
+  },
+  "hop_distribution": {
+    "2": 140,
+    "3": 77,
+    "4": 20
+  },
+  "questions": [
+    {
+      "id": "MH-001",
+      "group_sku": "SKU-3C-001",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-001",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "商品 绿联15.6寸防震笔记本电脑包 (SKU-3C-001) 属于哪个上级大类？",
+      "split": "val"
+    },
+    {
+      "id": "MH-002",
+      "group_sku": "SKU-3C-002",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-002",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "商品 绿联100W氮化镓四口充电器 (SKU-3C-002) 属于哪个上级大类？",
+      "split": "train"
+    },
+    {
+      "id": "MH-003",
+      "group_sku": "SKU-3C-003",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-003",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "商品 绿联十合一Type-C拓展坞 (SKU-3C-003) 属于哪个上级大类？",
+      "split": "train"
+    },
+    {
+      "id": "MH-004",
+      "group_sku": "SKU-3C-004",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-004",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "商品 绿联240W编织快充数据线2m (SKU-3C-004) 属于哪个上级大类？",
+      "split": "train"
+    },
+    {
+      "id": "MH-005",
+      "group_sku": "SKU-3C-005",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-005",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "商品 倍思65W氮化镓快充头 (SKU-3C-005) 属于哪个上级大类？",
+      "split": "train"
+    },
+    {
+      "id": "MH-006",
+      "group_sku": "SKU-3C-006",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-006",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "商品 倍思八合一金属拓展坞 (SKU-3C-006) 属于哪个上级大类？",
+      "split": "val"
+    },
+    {
+      "id": "MH-007",
+      "group_sku": "SKU-3C-007",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-007",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "商品 倍思Bowie主动降噪头戴耳机 (SKU-3C-007) 属于哪个上级大类？",
+      "split": "test"
+    },
+    {
+      "id": "MH-008",
+      "group_sku": "SKU-3C-008",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-008",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "商品 倍思20000mAh数显移动电源 (SKU-3C-008) 属于哪个上级大类？",
+      "split": "test"
+    },
+    {
+      "id": "MH-009",
+      "group_sku": "SKU-3C-009",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-009",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "商品 安克30W迷你氮化镓充电器 (SKU-3C-009) 属于哪个上级大类？",
+      "split": "train"
+    },
+    {
+      "id": "MH-010",
+      "group_sku": "SKU-3C-010",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-010",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "商品 安克10000mAh磁吸移动电源 (SKU-3C-010) 属于哪个上级大类？",
+      "split": "train"
+    },
+    {
+      "id": "MH-011",
+      "group_sku": "SKU-3C-011",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-011",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "商品 安克100W液态硅胶数据线1.5m (SKU-3C-011) 属于哪个上级大类？",
+      "split": "train"
+    },
+    {
+      "id": "MH-012",
+      "group_sku": "SKU-3C-012",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-012",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "商品 漫步者W820NB头戴式降噪耳机 (SKU-3C-012) 属于哪个上级大类？",
+      "split": "train"
+    },
+    {
+      "id": "MH-013",
+      "group_sku": "SKU-3C-013",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-013",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "商品 漫步者G3M双模轻量化无线鼠标 (SKU-3C-013) 属于哪个上级大类？",
+      "split": "train"
+    },
+    {
+      "id": "MH-014",
+      "group_sku": "SKU-3C-014",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-014",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "商品 TOMTOC 17.3寸防震游戏本电脑包 (SKU-3C-014) 属于哪个上级大类？",
+      "split": "train"
+    },
+    {
+      "id": "MH-015",
+      "group_sku": "SKU-3C-015",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-015",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "商品 WIWU 14寸防水内胆电脑包 (SKU-3C-015) 属于哪个上级大类？",
+      "split": "test"
+    },
+    {
+      "id": "MH-016",
+      "group_sku": "SKU-3C-016",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-016",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "商品 泰格斯16寸商务通勤电脑包 (SKU-3C-016) 属于哪个上级大类？",
+      "split": "val"
+    },
+    {
+      "id": "MH-017",
+      "group_sku": "SKU-3C-017",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-017",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "商品 Incase 13.3寸轻薄保护电脑包 (SKU-3C-017) 属于哪个上级大类？",
+      "split": "train"
+    },
+    {
+      "id": "MH-018",
+      "group_sku": "SKU-3C-018",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-018",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "商品 Keychron K2无线机械键盘84键 (SKU-3C-018) 属于哪个上级大类？",
+      "split": "train"
+    },
+    {
+      "id": "MH-019",
+      "group_sku": "SKU-3C-019",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-019",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "商品 VGN S99三模客制化机械键盘 (SKU-3C-019) 属于哪个上级大类？",
+      "split": "val"
+    },
+    {
+      "id": "MH-020",
+      "group_sku": "SKU-3C-020",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-020",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "商品 RK R65热插拔紧凑机械键盘 (SKU-3C-020) 属于哪个上级大类？",
+      "split": "train"
+    },
+    {
+      "id": "MH-021",
+      "group_sku": "SKU-3C-021",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-021",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "商品 Akko 5108B全尺寸机械键盘 (SKU-3C-021) 属于哪个上级大类？",
+      "split": "test"
+    },
+    {
+      "id": "MH-022",
+      "group_sku": "SKU-3C-022",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-022",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "商品 索尼WH-CH720N无线降噪耳机 (SKU-3C-022) 属于哪个上级大类？",
+      "split": "train"
+    },
+    {
+      "id": "MH-023",
+      "group_sku": "SKU-3C-023",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-023",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "商品 声阔Space One头戴降噪耳机 (SKU-3C-023) 属于哪个上级大类？",
+      "split": "train"
+    },
+    {
+      "id": "MH-024",
+      "group_sku": "SKU-3C-024",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-024",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "商品 酷态科15号20000mAh移动电源 (SKU-3C-024) 属于哪个上级大类？",
+      "split": "train"
+    },
+    {
+      "id": "MH-025",
+      "group_sku": "SKU-3C-025",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-025",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "商品 罗马仕30000mAh大容量充电宝 (SKU-3C-025) 属于哪个上级大类？",
+      "split": "train"
+    },
+    {
+      "id": "MH-026",
+      "group_sku": "SKU-3C-026",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-026",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "商品 闪极随行10000mAh快充移动电源 (SKU-3C-026) 属于哪个上级大类？",
+      "split": "train"
+    },
+    {
+      "id": "MH-027",
+      "group_sku": "SKU-3C-027",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-027",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "商品 海备思6合1便携拓展坞 (SKU-3C-027) 属于哪个上级大类？",
+      "split": "test"
+    },
+    {
+      "id": "MH-028",
+      "group_sku": "SKU-3C-028",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-028",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "商品 Alogic 12合1桌面扩展坞 (SKU-3C-028) 属于哪个上级大类？",
+      "split": "train"
+    },
+    {
+      "id": "MH-029",
+      "group_sku": "SKU-3C-029",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-029",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "商品 罗技G304轻量化无线鼠标 (SKU-3C-029) 属于哪个上级大类？",
+      "split": "val"
+    },
+    {
+      "id": "MH-030",
+      "group_sku": "SKU-3C-030",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-030",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "商品 雷蛇八岐大蛇V2无线鼠标 (SKU-3C-030) 属于哪个上级大类？",
+      "split": "train"
+    },
+    {
+      "id": "MH-031",
+      "group_sku": "SKU-3C-031",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-031",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "商品 迈从A5三模游戏无线鼠标 (SKU-3C-031) 属于哪个上级大类？",
+      "split": "train"
+    },
+    {
+      "id": "MH-032",
+      "group_sku": "SKU-3C-032",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-032",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "商品 贝尔金60W双头C口数据线1m (SKU-3C-032) 属于哪个上级大类？",
+      "split": "val"
+    },
+    {
+      "id": "MH-033",
+      "group_sku": "SKU-3C-033",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-033",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "商品 NativeUnion 45W双口氮化镓充电器 (SKU-3C-033) 属于哪个上级大类？",
+      "split": "test"
+    },
+    {
+      "id": "MH-034",
+      "group_sku": "SKU-3C-034",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-034",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "商品 Satechi 140W桌面氮化镓充电器 (SKU-3C-034) 属于哪个上级大类？",
+      "split": "train"
+    },
+    {
+      "id": "MH-035",
+      "group_sku": "SKU-3C-035",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-035",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "商品 JSAUX 15.6寸双肩防泼水电脑包 (SKU-3C-035) 属于哪个上级大类？",
+      "split": "train"
+    },
+    {
+      "id": "MH-036",
+      "group_sku": "SKU-APP-001",
+      "hops": 2,
+      "start_node": "sku:SKU-APP-001",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:apparel",
+      "gold_value": "服饰鞋包",
+      "question_zh": "商品 优衣库U系列重磅纯棉圆领T恤 (SKU-APP-001) 属于哪个上级大类？",
+      "split": "test"
+    },
+    {
+      "id": "MH-037",
+      "group_sku": "SKU-APP-002",
+      "hops": 2,
+      "start_node": "sku:SKU-APP-002",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:apparel",
+      "gold_value": "服饰鞋包",
+      "question_zh": "商品 优衣库美利奴羊毛针织开衫 (SKU-APP-002) 属于哪个上级大类？",
+      "split": "test"
+    },
+    {
+      "id": "MH-038",
+      "group_sku": "SKU-APP-003",
+      "hops": 2,
+      "start_node": "sku:SKU-APP-003",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:apparel",
+      "gold_value": "服饰鞋包",
+      "question_zh": "商品 伯希和抓绒加厚连帽卫衣 (SKU-APP-003) 属于哪个上级大类？",
+      "split": "val"
+    },
+    {
+      "id": "MH-039",
+      "group_sku": "SKU-APP-004",
+      "hops": 2,
+      "start_node": "sku:SKU-APP-004",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:apparel",
+      "gold_value": "服饰鞋包",
+      "question_zh": "商品 骆驼重磅纯棉复古连帽卫衣 (SKU-APP-004) 属于哪个上级大类？",
+      "split": "test"
+    },
+    {
+      "id": "MH-040",
+      "group_sku": "SKU-APP-005",
+      "hops": 2,
+      "start_node": "sku:SKU-APP-005",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:apparel",
+      "gold_value": "服饰鞋包",
+      "question_zh": "商品 骆驼三合一防风防水冲锋衣 (SKU-APP-005) 属于哪个上级大类？",
+      "split": "test"
+    },
+    {
+      "id": "MH-041",
+      "group_sku": "SKU-APP-006",
+      "hops": 2,
+      "start_node": "sku:SKU-APP-006",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:apparel",
+      "gold_value": "服饰鞋包",
+      "question_zh": "商品 凯乐石轻量徒步硬壳冲锋衣 (SKU-APP-006) 属于哪个上级大类？",
+      "split": "train"
+    },
+    {
+      "id": "MH-042",
+      "group_sku": "SKU-APP-007",
+      "hops": 2,
+      "start_node": "sku:SKU-APP-007",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:apparel",
+      "gold_value": "服饰鞋包",
+      "question_zh": "商品 探路者透气户外防泼水冲锋衣 (SKU-APP-007) 属于哪个上级大类？",
+      "split": "test"
+    },
+    {
+      "id": "MH-043",
+      "group_sku": "SKU-APP-008",
+      "hops": 2,
+      "start_node": "sku:SKU-APP-008",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:apparel",
+      "gold_value": "服饰鞋包",
+      "question_zh": "商品 北面DryVent经典防水冲锋衣 (SKU-APP-008) 属于哪个上级大类？",
+      "split": "train"
+    },
+    {
+      "id": "MH-044",
+      "group_sku": "SKU-APP-009",
+      "hops": 2,
+      "start_node": "sku:SKU-APP-009",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:apparel",
+      "gold_value": "服饰鞋包",
+      "question_zh": "商品 迪卡侬透气速干运动T恤 (SKU-APP-009) 属于哪个上级大类？",
+      "split": "train"
+    },
+    {
+      "id": "MH-045",
+      "group_sku": "SKU-APP-010",
+      "hops": 2,
+      "start_node": "sku:SKU-APP-010",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:apparel",
+      "gold_value": "服饰鞋包",
+      "question_zh": "商品 Carhartt K87重磅口袋T恤 (SKU-APP-010) 属于哪个上级大类？",
+      "split": "train"
+    },
+    {
+      "id": "MH-046",
+      "group_sku": "SKU-APP-011",
+      "hops": 2,
+      "start_node": "sku:SKU-APP-011",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:apparel",
+      "gold_value": "服饰鞋包",
+      "question_zh": "商品 冠军基础款刺绣连帽卫衣 (SKU-APP-011) 属于哪个上级大类？",
+      "split": "train"
+    },
+    {
+      "id": "MH-047",
+      "group_sku": "SKU-APP-012",
+      "hops": 2,
+      "start_node": "sku:SKU-APP-012",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:apparel",
+      "gold_value": "服饰鞋包",
+      "question_zh": "商品 无印良品棉混纺基础针织开衫 (SKU-APP-012) 属于哪个上级大类？",
+      "split": "val"
+    },
+    {
+      "id": "MH-048",
+      "group_sku": "SKU-APP-013",
+      "hops": 2,
+      "start_node": "sku:SKU-APP-013",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:apparel",
+      "gold_value": "服饰鞋包",
+      "question_zh": "商品 COS极简宽松罗纹针织开衫 (SKU-APP-013) 属于哪个上级大类？",
+      "split": "train"
+    },
+    {
+      "id": "MH-049",
+      "group_sku": "SKU-APP-014",
+      "hops": 2,
+      "start_node": "sku:SKU-APP-014",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:apparel",
+      "gold_value": "服饰鞋包",
+      "question_zh": "商品 Dickies 874多口袋直筒工装裤 (SKU-APP-014) 属于哪个上级大类？",
+      "split": "train"
+    },
+    {
+      "id": "MH-050",
+      "group_sku": "SKU-APP-015",
+      "hops": 2,
+      "start_node": "sku:SKU-APP-015",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:apparel",
+      "gold_value": "服饰鞋包",
+      "question_zh": "商品 Gramicci户外宽松束脚工装裤 (SKU-APP-015) 属于哪个上级大类？",
+      "split": "train"
+    },
+    {
+      "id": "MH-051",
+      "group_sku": "SKU-APP-016",
+      "hops": 2,
+      "start_node": "sku:SKU-APP-016",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:apparel",
+      "gold_value": "服饰鞋包",
+      "question_zh": "商品 Lee水洗耐磨直筒工装裤 (SKU-APP-016) 属于哪个上级大类？",
+      "split": "val"
+    },
+    {
+      "id": "MH-052",
+      "group_sku": "SKU-SKN-001",
+      "hops": 2,
+      "start_node": "sku:SKU-SKN-001",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:skincare",
+      "gold_value": "美妆个护",
+      "question_zh": "商品 适乐肤神经酰胺修护保湿面霜 (SKU-SKN-001) 属于哪个上级大类？",
+      "split": "val"
+    },
+    {
+      "id": "MH-053",
+      "group_sku": "SKU-SKN-002",
+      "hops": 2,
+      "start_node": "sku:SKU-SKN-002",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:skincare",
+      "gold_value": "美妆个护",
+      "question_zh": "商品 适乐肤水润温和氨基酸洁面 (SKU-SKN-002) 属于哪个上级大类？",
+      "split": "train"
+    },
+    {
+      "id": "MH-054",
+      "group_sku": "SKU-SKN-003",
+      "hops": 2,
+      "start_node": "sku:SKU-SKN-003",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:skincare",
+      "gold_value": "美妆个护",
+      "question_zh": "商品 理肤泉B5多效修护保湿面霜 (SKU-SKN-003) 属于哪个上级大类？",
+      "split": "train"
+    },
+    {
+      "id": "MH-055",
+      "group_sku": "SKU-SKN-004",
+      "hops": 2,
+      "start_node": "sku:SKU-SKN-004",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:skincare",
+      "gold_value": "美妆个护",
+      "question_zh": "商品 薇诺娜特护修护保湿面霜 (SKU-SKN-004) 属于哪个上级大类？",
+      "split": "val"
+    },
+    {
+      "id": "MH-056",
+      "group_sku": "SKU-SKN-005",
+      "hops": 2,
+      "start_node": "sku:SKU-SKN-005",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:skincare",
+      "gold_value": "美妆个护",
+      "question_zh": "商品 芙丽芳丝净润氨基酸洁面乳 (SKU-SKN-005) 属于哪个上级大类？",
+      "split": "train"
+    },
+    {
+      "id": "MH-057",
+      "group_sku": "SKU-SKN-006",
+      "hops": 2,
+      "start_node": "sku:SKU-SKN-006",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:skincare",
+      "gold_value": "美妆个护",
+      "question_zh": "商品 蜜丝婷小黄帽清爽防晒霜SPF50 (SKU-SKN-006) 属于哪个上级大类？",
+      "split": "train"
+    },
+    {
+      "id": "MH-058",
+      "group_sku": "SKU-SKN-007",
+      "hops": 2,
+      "start_node": "sku:SKU-SKN-007",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:skincare",
+      "gold_value": "美妆个护",
+      "question_zh": "商品 安热沙小金瓶防水防晒霜SPF50+ (SKU-SKN-007) 属于哪个上级大类？",
+      "split": "test"
+    },
+    {
+      "id": "MH-059",
+      "group_sku": "SKU-SKN-008",
+      "hops": 2,
+      "start_node": "sku:SKU-SKN-008",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:skincare",
+      "gold_value": "美妆个护",
+      "question_zh": "商品 肌研极润保湿透明质酸爽肤水 (SKU-SKN-008) 属于哪个上级大类？",
+      "split": "train"
+    },
+    {
+      "id": "MH-060",
+      "group_sku": "SKU-SKN-009",
+      "hops": 2,
+      "start_node": "sku:SKU-SKN-009",
+      "relation_template": [
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:skincare",
+      "gold_value": "美妆个护",
+      "question_zh": "商品 科颜氏金盏花舒缓植萃爽肤水 (SKU-SKN-009) 属于哪个上级大类？",
+      "split": "val"
+    },
+    {
+      "id": "MH-061",
+      "group_sku": "SKU-3C-001",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-001",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-3C-001:screen_size"
+      },
+      "gold_node": "val:screen_size:15.6",
+      "gold_value": "15.6",
+      "question_zh": "商品 SKU-3C-001 的 屏幕尺寸 是多少？",
+      "split": "val"
+    },
+    {
+      "id": "MH-062",
+      "group_sku": "SKU-3C-002",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-002",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-3C-002:power_w"
+      },
+      "gold_node": "val:power_w:100",
+      "gold_value": "100",
+      "question_zh": "商品 SKU-3C-002 的 输出功率 是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-063",
+      "group_sku": "SKU-3C-003",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-003",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-3C-003:ports"
+      },
+      "gold_node": "val:ports:10",
+      "gold_value": "10",
+      "question_zh": "商品 SKU-3C-003 的 接口数 是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-064",
+      "group_sku": "SKU-3C-004",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-004",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-3C-004:length_m"
+      },
+      "gold_node": "val:length_m:2.0",
+      "gold_value": "2.0",
+      "question_zh": "商品 SKU-3C-004 的 线长 是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-065",
+      "group_sku": "SKU-3C-005",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-005",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-3C-005:power_w"
+      },
+      "gold_node": "val:power_w:65",
+      "gold_value": "65",
+      "question_zh": "商品 SKU-3C-005 的 输出功率 是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-066",
+      "group_sku": "SKU-3C-006",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-006",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-3C-006:ports"
+      },
+      "gold_node": "val:ports:8",
+      "gold_value": "8",
+      "question_zh": "商品 SKU-3C-006 的 接口数 是多少？",
+      "split": "val"
+    },
+    {
+      "id": "MH-067",
+      "group_sku": "SKU-3C-007",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-007",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-3C-007:battery_h"
+      },
+      "gold_node": "val:battery_h:50",
+      "gold_value": "50",
+      "question_zh": "商品 SKU-3C-007 的 续航时长 是多少？",
+      "split": "test"
+    },
+    {
+      "id": "MH-068",
+      "group_sku": "SKU-3C-008",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-008",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-3C-008:capacity_mah"
+      },
+      "gold_node": "val:capacity_mah:20000",
+      "gold_value": "20000",
+      "question_zh": "商品 SKU-3C-008 的 容量 是多少？",
+      "split": "test"
+    },
+    {
+      "id": "MH-069",
+      "group_sku": "SKU-3C-009",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-009",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-3C-009:power_w"
+      },
+      "gold_node": "val:power_w:30",
+      "gold_value": "30",
+      "question_zh": "商品 SKU-3C-009 的 输出功率 是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-070",
+      "group_sku": "SKU-3C-010",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-010",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-3C-010:capacity_mah"
+      },
+      "gold_node": "val:capacity_mah:10000",
+      "gold_value": "10000",
+      "question_zh": "商品 SKU-3C-010 的 容量 是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-071",
+      "group_sku": "SKU-3C-011",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-011",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-3C-011:length_m"
+      },
+      "gold_node": "val:length_m:1.5",
+      "gold_value": "1.5",
+      "question_zh": "商品 SKU-3C-011 的 线长 是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-072",
+      "group_sku": "SKU-3C-012",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-012",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-3C-012:battery_h"
+      },
+      "gold_node": "val:battery_h:49",
+      "gold_value": "49",
+      "question_zh": "商品 SKU-3C-012 的 续航时长 是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-073",
+      "group_sku": "SKU-3C-013",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-013",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-3C-013:dpi"
+      },
+      "gold_node": "val:dpi:26000",
+      "gold_value": "26000",
+      "question_zh": "商品 SKU-3C-013 的 DPI 是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-074",
+      "group_sku": "SKU-3C-014",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-014",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-3C-014:screen_size"
+      },
+      "gold_node": "val:screen_size:17.3",
+      "gold_value": "17.3",
+      "question_zh": "商品 SKU-3C-014 的 屏幕尺寸 是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-075",
+      "group_sku": "SKU-3C-015",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-015",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-3C-015:screen_size"
+      },
+      "gold_node": "val:screen_size:14.0",
+      "gold_value": "14.0",
+      "question_zh": "商品 SKU-3C-015 的 屏幕尺寸 是多少？",
+      "split": "test"
+    },
+    {
+      "id": "MH-076",
+      "group_sku": "SKU-3C-016",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-016",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-3C-016:screen_size"
+      },
+      "gold_node": "val:screen_size:16.0",
+      "gold_value": "16.0",
+      "question_zh": "商品 SKU-3C-016 的 屏幕尺寸 是多少？",
+      "split": "val"
+    },
+    {
+      "id": "MH-077",
+      "group_sku": "SKU-3C-017",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-017",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-3C-017:screen_size"
+      },
+      "gold_node": "val:screen_size:13.3",
+      "gold_value": "13.3",
+      "question_zh": "商品 SKU-3C-017 的 屏幕尺寸 是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-078",
+      "group_sku": "SKU-3C-018",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-018",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-3C-018:keys"
+      },
+      "gold_node": "val:keys:84",
+      "gold_value": "84",
+      "question_zh": "商品 SKU-3C-018 的 按键数 是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-079",
+      "group_sku": "SKU-3C-019",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-019",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-3C-019:keys"
+      },
+      "gold_node": "val:keys:99",
+      "gold_value": "99",
+      "question_zh": "商品 SKU-3C-019 的 按键数 是多少？",
+      "split": "val"
+    },
+    {
+      "id": "MH-080",
+      "group_sku": "SKU-3C-020",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-020",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-3C-020:keys"
+      },
+      "gold_node": "val:keys:65",
+      "gold_value": "65",
+      "question_zh": "商品 SKU-3C-020 的 按键数 是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-081",
+      "group_sku": "SKU-3C-021",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-021",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-3C-021:keys"
+      },
+      "gold_node": "val:keys:108",
+      "gold_value": "108",
+      "question_zh": "商品 SKU-3C-021 的 按键数 是多少？",
+      "split": "test"
+    },
+    {
+      "id": "MH-082",
+      "group_sku": "SKU-3C-022",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-022",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-3C-022:battery_h"
+      },
+      "gold_node": "val:battery_h:35",
+      "gold_value": "35",
+      "question_zh": "商品 SKU-3C-022 的 续航时长 是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-083",
+      "group_sku": "SKU-3C-023",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-023",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-3C-023:battery_h"
+      },
+      "gold_node": "val:battery_h:55",
+      "gold_value": "55",
+      "question_zh": "商品 SKU-3C-023 的 续航时长 是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-084",
+      "group_sku": "SKU-3C-024",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-024",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-3C-024:capacity_mah"
+      },
+      "gold_node": "val:capacity_mah:20000",
+      "gold_value": "20000",
+      "question_zh": "商品 SKU-3C-024 的 容量 是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-085",
+      "group_sku": "SKU-3C-025",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-025",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-3C-025:capacity_mah"
+      },
+      "gold_node": "val:capacity_mah:30000",
+      "gold_value": "30000",
+      "question_zh": "商品 SKU-3C-025 的 容量 是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-086",
+      "group_sku": "SKU-3C-026",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-026",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-3C-026:capacity_mah"
+      },
+      "gold_node": "val:capacity_mah:10000",
+      "gold_value": "10000",
+      "question_zh": "商品 SKU-3C-026 的 容量 是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-087",
+      "group_sku": "SKU-3C-027",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-027",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-3C-027:ports"
+      },
+      "gold_node": "val:ports:6",
+      "gold_value": "6",
+      "question_zh": "商品 SKU-3C-027 的 接口数 是多少？",
+      "split": "test"
+    },
+    {
+      "id": "MH-088",
+      "group_sku": "SKU-3C-028",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-028",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-3C-028:ports"
+      },
+      "gold_node": "val:ports:12",
+      "gold_value": "12",
+      "question_zh": "商品 SKU-3C-028 的 接口数 是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-089",
+      "group_sku": "SKU-3C-029",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-029",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-3C-029:dpi"
+      },
+      "gold_node": "val:dpi:12000",
+      "gold_value": "12000",
+      "question_zh": "商品 SKU-3C-029 的 DPI 是多少？",
+      "split": "val"
+    },
+    {
+      "id": "MH-090",
+      "group_sku": "SKU-3C-030",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-030",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-3C-030:dpi"
+      },
+      "gold_node": "val:dpi:18000",
+      "gold_value": "18000",
+      "question_zh": "商品 SKU-3C-030 的 DPI 是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-091",
+      "group_sku": "SKU-3C-031",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-031",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-3C-031:dpi"
+      },
+      "gold_node": "val:dpi:26000",
+      "gold_value": "26000",
+      "question_zh": "商品 SKU-3C-031 的 DPI 是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-092",
+      "group_sku": "SKU-3C-032",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-032",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-3C-032:length_m"
+      },
+      "gold_node": "val:length_m:1.0",
+      "gold_value": "1.0",
+      "question_zh": "商品 SKU-3C-032 的 线长 是多少？",
+      "split": "val"
+    },
+    {
+      "id": "MH-093",
+      "group_sku": "SKU-3C-033",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-033",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-3C-033:power_w"
+      },
+      "gold_node": "val:power_w:45",
+      "gold_value": "45",
+      "question_zh": "商品 SKU-3C-033 的 输出功率 是多少？",
+      "split": "test"
+    },
+    {
+      "id": "MH-094",
+      "group_sku": "SKU-3C-034",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-034",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-3C-034:power_w"
+      },
+      "gold_node": "val:power_w:140",
+      "gold_value": "140",
+      "question_zh": "商品 SKU-3C-034 的 输出功率 是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-095",
+      "group_sku": "SKU-3C-035",
+      "hops": 2,
+      "start_node": "sku:SKU-3C-035",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-3C-035:screen_size"
+      },
+      "gold_node": "val:screen_size:15.6",
+      "gold_value": "15.6",
+      "question_zh": "商品 SKU-3C-035 的 屏幕尺寸 是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-096",
+      "group_sku": "SKU-APP-001",
+      "hops": 2,
+      "start_node": "sku:SKU-APP-001",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-APP-001:fabric_gsm"
+      },
+      "gold_node": "val:fabric_gsm:240",
+      "gold_value": "240",
+      "question_zh": "商品 SKU-APP-001 的 克重 是多少？",
+      "split": "test"
+    },
+    {
+      "id": "MH-097",
+      "group_sku": "SKU-APP-002",
+      "hops": 2,
+      "start_node": "sku:SKU-APP-002",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-APP-002:wool_pct"
+      },
+      "gold_node": "val:wool_pct:55",
+      "gold_value": "55",
+      "question_zh": "商品 SKU-APP-002 的 羊毛含量 是多少？",
+      "split": "test"
+    },
+    {
+      "id": "MH-098",
+      "group_sku": "SKU-APP-003",
+      "hops": 2,
+      "start_node": "sku:SKU-APP-003",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-APP-003:fabric_gsm"
+      },
+      "gold_node": "val:fabric_gsm:380",
+      "gold_value": "380",
+      "question_zh": "商品 SKU-APP-003 的 克重 是多少？",
+      "split": "val"
+    },
+    {
+      "id": "MH-099",
+      "group_sku": "SKU-APP-004",
+      "hops": 2,
+      "start_node": "sku:SKU-APP-004",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-APP-004:fabric_gsm"
+      },
+      "gold_node": "val:fabric_gsm:420",
+      "gold_value": "420",
+      "question_zh": "商品 SKU-APP-004 的 克重 是多少？",
+      "split": "test"
+    },
+    {
+      "id": "MH-100",
+      "group_sku": "SKU-APP-005",
+      "hops": 2,
+      "start_node": "sku:SKU-APP-005",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-APP-005:waterproof_mm"
+      },
+      "gold_node": "val:waterproof_mm:15000",
+      "gold_value": "15000",
+      "question_zh": "商品 SKU-APP-005 的 防水指数 是多少？",
+      "split": "test"
+    },
+    {
+      "id": "MH-101",
+      "group_sku": "SKU-APP-006",
+      "hops": 2,
+      "start_node": "sku:SKU-APP-006",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-APP-006:waterproof_mm"
+      },
+      "gold_node": "val:waterproof_mm:20000",
+      "gold_value": "20000",
+      "question_zh": "商品 SKU-APP-006 的 防水指数 是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-102",
+      "group_sku": "SKU-APP-007",
+      "hops": 2,
+      "start_node": "sku:SKU-APP-007",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-APP-007:waterproof_mm"
+      },
+      "gold_node": "val:waterproof_mm:10000",
+      "gold_value": "10000",
+      "question_zh": "商品 SKU-APP-007 的 防水指数 是多少？",
+      "split": "test"
+    },
+    {
+      "id": "MH-103",
+      "group_sku": "SKU-APP-008",
+      "hops": 2,
+      "start_node": "sku:SKU-APP-008",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-APP-008:waterproof_mm"
+      },
+      "gold_node": "val:waterproof_mm:18000",
+      "gold_value": "18000",
+      "question_zh": "商品 SKU-APP-008 的 防水指数 是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-104",
+      "group_sku": "SKU-APP-009",
+      "hops": 2,
+      "start_node": "sku:SKU-APP-009",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-APP-009:fabric_gsm"
+      },
+      "gold_node": "val:fabric_gsm:170",
+      "gold_value": "170",
+      "question_zh": "商品 SKU-APP-009 的 克重 是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-105",
+      "group_sku": "SKU-APP-010",
+      "hops": 2,
+      "start_node": "sku:SKU-APP-010",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-APP-010:fabric_gsm"
+      },
+      "gold_node": "val:fabric_gsm:265",
+      "gold_value": "265",
+      "question_zh": "商品 SKU-APP-010 的 克重 是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-106",
+      "group_sku": "SKU-APP-011",
+      "hops": 2,
+      "start_node": "sku:SKU-APP-011",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-APP-011:fabric_gsm"
+      },
+      "gold_node": "val:fabric_gsm:360",
+      "gold_value": "360",
+      "question_zh": "商品 SKU-APP-011 的 克重 是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-107",
+      "group_sku": "SKU-APP-012",
+      "hops": 2,
+      "start_node": "sku:SKU-APP-012",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-APP-012:wool_pct"
+      },
+      "gold_node": "val:wool_pct:20",
+      "gold_value": "20",
+      "question_zh": "商品 SKU-APP-012 的 羊毛含量 是多少？",
+      "split": "val"
+    },
+    {
+      "id": "MH-108",
+      "group_sku": "SKU-APP-013",
+      "hops": 2,
+      "start_node": "sku:SKU-APP-013",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-APP-013:wool_pct"
+      },
+      "gold_node": "val:wool_pct:60",
+      "gold_value": "60",
+      "question_zh": "商品 SKU-APP-013 的 羊毛含量 是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-109",
+      "group_sku": "SKU-APP-014",
+      "hops": 2,
+      "start_node": "sku:SKU-APP-014",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-APP-014:pockets"
+      },
+      "gold_node": "val:pockets:6",
+      "gold_value": "6",
+      "question_zh": "商品 SKU-APP-014 的 口袋数 是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-110",
+      "group_sku": "SKU-APP-015",
+      "hops": 2,
+      "start_node": "sku:SKU-APP-015",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-APP-015:pockets"
+      },
+      "gold_node": "val:pockets:6",
+      "gold_value": "6",
+      "question_zh": "商品 SKU-APP-015 的 口袋数 是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-111",
+      "group_sku": "SKU-APP-016",
+      "hops": 2,
+      "start_node": "sku:SKU-APP-016",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-APP-016:pockets"
+      },
+      "gold_node": "val:pockets:7",
+      "gold_value": "7",
+      "question_zh": "商品 SKU-APP-016 的 口袋数 是多少？",
+      "split": "val"
+    },
+    {
+      "id": "MH-112",
+      "group_sku": "SKU-SKN-001",
+      "hops": 2,
+      "start_node": "sku:SKU-SKN-001",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-SKN-001:volume_ml"
+      },
+      "gold_node": "val:volume_ml:85",
+      "gold_value": "85",
+      "question_zh": "商品 SKU-SKN-001 的 容量 是多少？",
+      "split": "val"
+    },
+    {
+      "id": "MH-113",
+      "group_sku": "SKU-SKN-002",
+      "hops": 2,
+      "start_node": "sku:SKU-SKN-002",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-SKN-002:volume_ml"
+      },
+      "gold_node": "val:volume_ml:150",
+      "gold_value": "150",
+      "question_zh": "商品 SKU-SKN-002 的 容量 是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-114",
+      "group_sku": "SKU-SKN-003",
+      "hops": 2,
+      "start_node": "sku:SKU-SKN-003",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-SKN-003:volume_ml"
+      },
+      "gold_node": "val:volume_ml:40",
+      "gold_value": "40",
+      "question_zh": "商品 SKU-SKN-003 的 容量 是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-115",
+      "group_sku": "SKU-SKN-004",
+      "hops": 2,
+      "start_node": "sku:SKU-SKN-004",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-SKN-004:volume_ml"
+      },
+      "gold_node": "val:volume_ml:50",
+      "gold_value": "50",
+      "question_zh": "商品 SKU-SKN-004 的 容量 是多少？",
+      "split": "val"
+    },
+    {
+      "id": "MH-116",
+      "group_sku": "SKU-SKN-005",
+      "hops": 2,
+      "start_node": "sku:SKU-SKN-005",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-SKN-005:volume_ml"
+      },
+      "gold_node": "val:volume_ml:100",
+      "gold_value": "100",
+      "question_zh": "商品 SKU-SKN-005 的 容量 是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-117",
+      "group_sku": "SKU-SKN-006",
+      "hops": 2,
+      "start_node": "sku:SKU-SKN-006",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-SKN-006:volume_ml"
+      },
+      "gold_node": "val:volume_ml:40",
+      "gold_value": "40",
+      "question_zh": "商品 SKU-SKN-006 的 容量 是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-118",
+      "group_sku": "SKU-SKN-007",
+      "hops": 2,
+      "start_node": "sku:SKU-SKN-007",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-SKN-007:volume_ml"
+      },
+      "gold_node": "val:volume_ml:60",
+      "gold_value": "60",
+      "question_zh": "商品 SKU-SKN-007 的 容量 是多少？",
+      "split": "test"
+    },
+    {
+      "id": "MH-119",
+      "group_sku": "SKU-SKN-008",
+      "hops": 2,
+      "start_node": "sku:SKU-SKN-008",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-SKN-008:volume_ml"
+      },
+      "gold_node": "val:volume_ml:170",
+      "gold_value": "170",
+      "question_zh": "商品 SKU-SKN-008 的 容量 是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-120",
+      "group_sku": "SKU-SKN-009",
+      "hops": 2,
+      "start_node": "sku:SKU-SKN-009",
+      "relation_template": [
+        "has_spec",
+        "spec_value"
+      ],
+      "target_type": "spec_value",
+      "anchor_constraints": {
+        "1": "spec:SKU-SKN-009:volume_ml"
+      },
+      "gold_node": "val:volume_ml:250",
+      "gold_value": "250",
+      "question_zh": "商品 SKU-SKN-009 的 容量 是多少？",
+      "split": "val"
+    },
+    {
+      "id": "MH-121",
+      "group_sku": "SKU-3C-001",
+      "hops": 2,
+      "start_node": "order:ORD-20261001-001",
+      "relation_template": [
+        "ordered_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {},
+      "gold_node": "brand:UGREEN",
+      "gold_value": "UGREEN",
+      "question_zh": "订单 ORD-20261001-001 购买的商品属于哪个品牌？",
+      "split": "val"
+    },
+    {
+      "id": "MH-122",
+      "group_sku": "SKU-3C-005",
+      "hops": 2,
+      "start_node": "order:ORD-20261001-002",
+      "relation_template": [
+        "ordered_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {},
+      "gold_node": "brand:Baseus",
+      "gold_value": "Baseus",
+      "question_zh": "订单 ORD-20261001-002 购买的商品属于哪个品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-123",
+      "group_sku": "SKU-APP-003",
+      "hops": 2,
+      "start_node": "order:ORD-20261001-003",
+      "relation_template": [
+        "ordered_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {},
+      "gold_node": "brand:Pelliot",
+      "gold_value": "Pelliot",
+      "question_zh": "订单 ORD-20261001-003 购买的商品属于哪个品牌？",
+      "split": "val"
+    },
+    {
+      "id": "MH-124",
+      "group_sku": "SKU-3C-012",
+      "hops": 2,
+      "start_node": "order:ORD-20261001-004",
+      "relation_template": [
+        "ordered_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {},
+      "gold_node": "brand:Edifier",
+      "gold_value": "Edifier",
+      "question_zh": "订单 ORD-20261001-004 购买的商品属于哪个品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-125",
+      "group_sku": "SKU-3C-018",
+      "hops": 2,
+      "start_node": "order:ORD-20261001-005",
+      "relation_template": [
+        "ordered_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {},
+      "gold_node": "brand:Keychron",
+      "gold_value": "Keychron",
+      "question_zh": "订单 ORD-20261001-005 购买的商品属于哪个品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-126",
+      "group_sku": "SKU-SKN-001",
+      "hops": 2,
+      "start_node": "order:ORD-20261001-006",
+      "relation_template": [
+        "ordered_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {},
+      "gold_node": "brand:CeraVe",
+      "gold_value": "CeraVe",
+      "question_zh": "订单 ORD-20261001-006 购买的商品属于哪个品牌？",
+      "split": "val"
+    },
+    {
+      "id": "MH-127",
+      "group_sku": "SKU-3C-002",
+      "hops": 2,
+      "start_node": "order:ORD-20261001-007",
+      "relation_template": [
+        "ordered_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {},
+      "gold_node": "brand:UGREEN",
+      "gold_value": "UGREEN",
+      "question_zh": "订单 ORD-20261001-007 购买的商品属于哪个品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-128",
+      "group_sku": "SKU-APP-005",
+      "hops": 2,
+      "start_node": "order:ORD-20261001-008",
+      "relation_template": [
+        "ordered_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {},
+      "gold_node": "brand:Camel",
+      "gold_value": "Camel",
+      "question_zh": "订单 ORD-20261001-008 购买的商品属于哪个品牌？",
+      "split": "test"
+    },
+    {
+      "id": "MH-129",
+      "group_sku": "SKU-3C-024",
+      "hops": 2,
+      "start_node": "order:ORD-20261001-009",
+      "relation_template": [
+        "ordered_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {},
+      "gold_node": "brand:Cuktech",
+      "gold_value": "Cuktech",
+      "question_zh": "订单 ORD-20261001-009 购买的商品属于哪个品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-130",
+      "group_sku": "SKU-SKN-006",
+      "hops": 2,
+      "start_node": "order:ORD-20261001-010",
+      "relation_template": [
+        "ordered_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {},
+      "gold_node": "brand:Mistine",
+      "gold_value": "Mistine",
+      "question_zh": "订单 ORD-20261001-010 购买的商品属于哪个品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-131",
+      "group_sku": "SKU-3C-001",
+      "hops": 2,
+      "start_node": "order:ORD-20261001-001",
+      "relation_template": [
+        "refs_rule",
+        "rule_window"
+      ],
+      "target_type": "window",
+      "anchor_constraints": {
+        "1": "rule:RULE-RET-7D"
+      },
+      "gold_node": "window:168",
+      "gold_value": "168h",
+      "question_zh": "订单 ORD-20261001-001 引用的退货规则时效窗口是多少小时？",
+      "split": "val"
+    },
+    {
+      "id": "MH-132",
+      "group_sku": "SKU-3C-005",
+      "hops": 2,
+      "start_node": "order:ORD-20261001-002",
+      "relation_template": [
+        "refs_rule",
+        "rule_window"
+      ],
+      "target_type": "window",
+      "anchor_constraints": {
+        "1": "rule:RULE-RET-7D"
+      },
+      "gold_node": "window:168",
+      "gold_value": "168h",
+      "question_zh": "订单 ORD-20261001-002 引用的退货规则时效窗口是多少小时？",
+      "split": "train"
+    },
+    {
+      "id": "MH-133",
+      "group_sku": "SKU-APP-003",
+      "hops": 2,
+      "start_node": "order:ORD-20261001-003",
+      "relation_template": [
+        "refs_rule",
+        "rule_window"
+      ],
+      "target_type": "window",
+      "anchor_constraints": {
+        "1": "rule:RULE-RET-7D"
+      },
+      "gold_node": "window:168",
+      "gold_value": "168h",
+      "question_zh": "订单 ORD-20261001-003 引用的退货规则时效窗口是多少小时？",
+      "split": "val"
+    },
+    {
+      "id": "MH-134",
+      "group_sku": "SKU-3C-012",
+      "hops": 2,
+      "start_node": "order:ORD-20261001-004",
+      "relation_template": [
+        "refs_rule",
+        "rule_window"
+      ],
+      "target_type": "window",
+      "anchor_constraints": {
+        "1": "rule:RULE-RET-7D"
+      },
+      "gold_node": "window:168",
+      "gold_value": "168h",
+      "question_zh": "订单 ORD-20261001-004 引用的退货规则时效窗口是多少小时？",
+      "split": "train"
+    },
+    {
+      "id": "MH-135",
+      "group_sku": "SKU-3C-018",
+      "hops": 2,
+      "start_node": "order:ORD-20261001-005",
+      "relation_template": [
+        "refs_rule",
+        "rule_window"
+      ],
+      "target_type": "window",
+      "anchor_constraints": {
+        "1": "rule:RULE-RET-7D"
+      },
+      "gold_node": "window:168",
+      "gold_value": "168h",
+      "question_zh": "订单 ORD-20261001-005 引用的退货规则时效窗口是多少小时？",
+      "split": "train"
+    },
+    {
+      "id": "MH-136",
+      "group_sku": "SKU-SKN-001",
+      "hops": 2,
+      "start_node": "order:ORD-20261001-006",
+      "relation_template": [
+        "refs_rule",
+        "rule_window"
+      ],
+      "target_type": "window",
+      "anchor_constraints": {
+        "1": "rule:RULE-RET-7D"
+      },
+      "gold_node": "window:168",
+      "gold_value": "168h",
+      "question_zh": "订单 ORD-20261001-006 引用的退货规则时效窗口是多少小时？",
+      "split": "val"
+    },
+    {
+      "id": "MH-137",
+      "group_sku": "SKU-3C-002",
+      "hops": 2,
+      "start_node": "order:ORD-20261001-007",
+      "relation_template": [
+        "refs_rule",
+        "rule_window"
+      ],
+      "target_type": "window",
+      "anchor_constraints": {
+        "1": "rule:RULE-RET-7D"
+      },
+      "gold_node": "window:168",
+      "gold_value": "168h",
+      "question_zh": "订单 ORD-20261001-007 引用的退货规则时效窗口是多少小时？",
+      "split": "train"
+    },
+    {
+      "id": "MH-138",
+      "group_sku": "SKU-APP-005",
+      "hops": 2,
+      "start_node": "order:ORD-20261001-008",
+      "relation_template": [
+        "refs_rule",
+        "rule_window"
+      ],
+      "target_type": "window",
+      "anchor_constraints": {
+        "1": "rule:RULE-RET-7D"
+      },
+      "gold_node": "window:168",
+      "gold_value": "168h",
+      "question_zh": "订单 ORD-20261001-008 引用的退货规则时效窗口是多少小时？",
+      "split": "test"
+    },
+    {
+      "id": "MH-139",
+      "group_sku": "SKU-3C-024",
+      "hops": 2,
+      "start_node": "order:ORD-20261001-009",
+      "relation_template": [
+        "refs_rule",
+        "rule_window"
+      ],
+      "target_type": "window",
+      "anchor_constraints": {
+        "1": "rule:RULE-RET-7D"
+      },
+      "gold_node": "window:168",
+      "gold_value": "168h",
+      "question_zh": "订单 ORD-20261001-009 引用的退货规则时效窗口是多少小时？",
+      "split": "train"
+    },
+    {
+      "id": "MH-140",
+      "group_sku": "SKU-SKN-006",
+      "hops": 2,
+      "start_node": "order:ORD-20261001-010",
+      "relation_template": [
+        "refs_rule",
+        "rule_window"
+      ],
+      "target_type": "window",
+      "anchor_constraints": {
+        "1": "rule:RULE-RET-7D"
+      },
+      "gold_node": "window:168",
+      "gold_value": "168h",
+      "question_zh": "订单 ORD-20261001-010 引用的退货规则时效窗口是多少小时？",
+      "split": "train"
+    },
+    {
+      "id": "MH-141",
+      "group_sku": "SKU-3C-001",
+      "hops": 3,
+      "start_node": "sku:SKU-3C-001",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-3C-014"
+      },
+      "gold_node": "brand:TOMTOC",
+      "gold_value": "TOMTOC",
+      "question_zh": "与 SKU-3C-001 同子类目的指定商品 SKU-3C-014 属于什么品牌？",
+      "split": "val"
+    },
+    {
+      "id": "MH-142",
+      "group_sku": "SKU-3C-002",
+      "hops": 3,
+      "start_node": "sku:SKU-3C-002",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-3C-005"
+      },
+      "gold_node": "brand:Baseus",
+      "gold_value": "Baseus",
+      "question_zh": "与 SKU-3C-002 同子类目的指定商品 SKU-3C-005 属于什么品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-143",
+      "group_sku": "SKU-3C-003",
+      "hops": 3,
+      "start_node": "sku:SKU-3C-003",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-3C-006"
+      },
+      "gold_node": "brand:Baseus",
+      "gold_value": "Baseus",
+      "question_zh": "与 SKU-3C-003 同子类目的指定商品 SKU-3C-006 属于什么品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-144",
+      "group_sku": "SKU-3C-004",
+      "hops": 3,
+      "start_node": "sku:SKU-3C-004",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-3C-011"
+      },
+      "gold_node": "brand:Anker",
+      "gold_value": "Anker",
+      "question_zh": "与 SKU-3C-004 同子类目的指定商品 SKU-3C-011 属于什么品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-145",
+      "group_sku": "SKU-3C-005",
+      "hops": 3,
+      "start_node": "sku:SKU-3C-005",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-3C-002"
+      },
+      "gold_node": "brand:UGREEN",
+      "gold_value": "UGREEN",
+      "question_zh": "与 SKU-3C-005 同子类目的指定商品 SKU-3C-002 属于什么品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-146",
+      "group_sku": "SKU-3C-006",
+      "hops": 3,
+      "start_node": "sku:SKU-3C-006",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-3C-003"
+      },
+      "gold_node": "brand:UGREEN",
+      "gold_value": "UGREEN",
+      "question_zh": "与 SKU-3C-006 同子类目的指定商品 SKU-3C-003 属于什么品牌？",
+      "split": "val"
+    },
+    {
+      "id": "MH-147",
+      "group_sku": "SKU-3C-007",
+      "hops": 3,
+      "start_node": "sku:SKU-3C-007",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-3C-012"
+      },
+      "gold_node": "brand:Edifier",
+      "gold_value": "Edifier",
+      "question_zh": "与 SKU-3C-007 同子类目的指定商品 SKU-3C-012 属于什么品牌？",
+      "split": "test"
+    },
+    {
+      "id": "MH-148",
+      "group_sku": "SKU-3C-008",
+      "hops": 3,
+      "start_node": "sku:SKU-3C-008",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-3C-010"
+      },
+      "gold_node": "brand:Anker",
+      "gold_value": "Anker",
+      "question_zh": "与 SKU-3C-008 同子类目的指定商品 SKU-3C-010 属于什么品牌？",
+      "split": "test"
+    },
+    {
+      "id": "MH-149",
+      "group_sku": "SKU-3C-009",
+      "hops": 3,
+      "start_node": "sku:SKU-3C-009",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-3C-002"
+      },
+      "gold_node": "brand:UGREEN",
+      "gold_value": "UGREEN",
+      "question_zh": "与 SKU-3C-009 同子类目的指定商品 SKU-3C-002 属于什么品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-150",
+      "group_sku": "SKU-3C-010",
+      "hops": 3,
+      "start_node": "sku:SKU-3C-010",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-3C-008"
+      },
+      "gold_node": "brand:Baseus",
+      "gold_value": "Baseus",
+      "question_zh": "与 SKU-3C-010 同子类目的指定商品 SKU-3C-008 属于什么品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-151",
+      "group_sku": "SKU-3C-011",
+      "hops": 3,
+      "start_node": "sku:SKU-3C-011",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-3C-004"
+      },
+      "gold_node": "brand:UGREEN",
+      "gold_value": "UGREEN",
+      "question_zh": "与 SKU-3C-011 同子类目的指定商品 SKU-3C-004 属于什么品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-152",
+      "group_sku": "SKU-3C-012",
+      "hops": 3,
+      "start_node": "sku:SKU-3C-012",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-3C-007"
+      },
+      "gold_node": "brand:Baseus",
+      "gold_value": "Baseus",
+      "question_zh": "与 SKU-3C-012 同子类目的指定商品 SKU-3C-007 属于什么品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-153",
+      "group_sku": "SKU-3C-013",
+      "hops": 3,
+      "start_node": "sku:SKU-3C-013",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-3C-029"
+      },
+      "gold_node": "brand:Logitech",
+      "gold_value": "Logitech",
+      "question_zh": "与 SKU-3C-013 同子类目的指定商品 SKU-3C-029 属于什么品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-154",
+      "group_sku": "SKU-3C-014",
+      "hops": 3,
+      "start_node": "sku:SKU-3C-014",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-3C-001"
+      },
+      "gold_node": "brand:UGREEN",
+      "gold_value": "UGREEN",
+      "question_zh": "与 SKU-3C-014 同子类目的指定商品 SKU-3C-001 属于什么品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-155",
+      "group_sku": "SKU-3C-015",
+      "hops": 3,
+      "start_node": "sku:SKU-3C-015",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-3C-001"
+      },
+      "gold_node": "brand:UGREEN",
+      "gold_value": "UGREEN",
+      "question_zh": "与 SKU-3C-015 同子类目的指定商品 SKU-3C-001 属于什么品牌？",
+      "split": "test"
+    },
+    {
+      "id": "MH-156",
+      "group_sku": "SKU-3C-016",
+      "hops": 3,
+      "start_node": "sku:SKU-3C-016",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-3C-001"
+      },
+      "gold_node": "brand:UGREEN",
+      "gold_value": "UGREEN",
+      "question_zh": "与 SKU-3C-016 同子类目的指定商品 SKU-3C-001 属于什么品牌？",
+      "split": "val"
+    },
+    {
+      "id": "MH-157",
+      "group_sku": "SKU-3C-017",
+      "hops": 3,
+      "start_node": "sku:SKU-3C-017",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-3C-001"
+      },
+      "gold_node": "brand:UGREEN",
+      "gold_value": "UGREEN",
+      "question_zh": "与 SKU-3C-017 同子类目的指定商品 SKU-3C-001 属于什么品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-158",
+      "group_sku": "SKU-3C-018",
+      "hops": 3,
+      "start_node": "sku:SKU-3C-018",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-3C-019"
+      },
+      "gold_node": "brand:VGN",
+      "gold_value": "VGN",
+      "question_zh": "与 SKU-3C-018 同子类目的指定商品 SKU-3C-019 属于什么品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-159",
+      "group_sku": "SKU-3C-019",
+      "hops": 3,
+      "start_node": "sku:SKU-3C-019",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-3C-018"
+      },
+      "gold_node": "brand:Keychron",
+      "gold_value": "Keychron",
+      "question_zh": "与 SKU-3C-019 同子类目的指定商品 SKU-3C-018 属于什么品牌？",
+      "split": "val"
+    },
+    {
+      "id": "MH-160",
+      "group_sku": "SKU-3C-020",
+      "hops": 3,
+      "start_node": "sku:SKU-3C-020",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-3C-018"
+      },
+      "gold_node": "brand:Keychron",
+      "gold_value": "Keychron",
+      "question_zh": "与 SKU-3C-020 同子类目的指定商品 SKU-3C-018 属于什么品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-161",
+      "group_sku": "SKU-3C-021",
+      "hops": 3,
+      "start_node": "sku:SKU-3C-021",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-3C-018"
+      },
+      "gold_node": "brand:Keychron",
+      "gold_value": "Keychron",
+      "question_zh": "与 SKU-3C-021 同子类目的指定商品 SKU-3C-018 属于什么品牌？",
+      "split": "test"
+    },
+    {
+      "id": "MH-162",
+      "group_sku": "SKU-3C-022",
+      "hops": 3,
+      "start_node": "sku:SKU-3C-022",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-3C-007"
+      },
+      "gold_node": "brand:Baseus",
+      "gold_value": "Baseus",
+      "question_zh": "与 SKU-3C-022 同子类目的指定商品 SKU-3C-007 属于什么品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-163",
+      "group_sku": "SKU-3C-023",
+      "hops": 3,
+      "start_node": "sku:SKU-3C-023",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-3C-007"
+      },
+      "gold_node": "brand:Baseus",
+      "gold_value": "Baseus",
+      "question_zh": "与 SKU-3C-023 同子类目的指定商品 SKU-3C-007 属于什么品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-164",
+      "group_sku": "SKU-3C-024",
+      "hops": 3,
+      "start_node": "sku:SKU-3C-024",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-3C-008"
+      },
+      "gold_node": "brand:Baseus",
+      "gold_value": "Baseus",
+      "question_zh": "与 SKU-3C-024 同子类目的指定商品 SKU-3C-008 属于什么品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-165",
+      "group_sku": "SKU-3C-025",
+      "hops": 3,
+      "start_node": "sku:SKU-3C-025",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-3C-008"
+      },
+      "gold_node": "brand:Baseus",
+      "gold_value": "Baseus",
+      "question_zh": "与 SKU-3C-025 同子类目的指定商品 SKU-3C-008 属于什么品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-166",
+      "group_sku": "SKU-3C-026",
+      "hops": 3,
+      "start_node": "sku:SKU-3C-026",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-3C-008"
+      },
+      "gold_node": "brand:Baseus",
+      "gold_value": "Baseus",
+      "question_zh": "与 SKU-3C-026 同子类目的指定商品 SKU-3C-008 属于什么品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-167",
+      "group_sku": "SKU-3C-027",
+      "hops": 3,
+      "start_node": "sku:SKU-3C-027",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-3C-003"
+      },
+      "gold_node": "brand:UGREEN",
+      "gold_value": "UGREEN",
+      "question_zh": "与 SKU-3C-027 同子类目的指定商品 SKU-3C-003 属于什么品牌？",
+      "split": "test"
+    },
+    {
+      "id": "MH-168",
+      "group_sku": "SKU-3C-028",
+      "hops": 3,
+      "start_node": "sku:SKU-3C-028",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-3C-003"
+      },
+      "gold_node": "brand:UGREEN",
+      "gold_value": "UGREEN",
+      "question_zh": "与 SKU-3C-028 同子类目的指定商品 SKU-3C-003 属于什么品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-169",
+      "group_sku": "SKU-3C-029",
+      "hops": 3,
+      "start_node": "sku:SKU-3C-029",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-3C-013"
+      },
+      "gold_node": "brand:Edifier",
+      "gold_value": "Edifier",
+      "question_zh": "与 SKU-3C-029 同子类目的指定商品 SKU-3C-013 属于什么品牌？",
+      "split": "val"
+    },
+    {
+      "id": "MH-170",
+      "group_sku": "SKU-3C-030",
+      "hops": 3,
+      "start_node": "sku:SKU-3C-030",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-3C-013"
+      },
+      "gold_node": "brand:Edifier",
+      "gold_value": "Edifier",
+      "question_zh": "与 SKU-3C-030 同子类目的指定商品 SKU-3C-013 属于什么品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-171",
+      "group_sku": "SKU-3C-031",
+      "hops": 3,
+      "start_node": "sku:SKU-3C-031",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-3C-013"
+      },
+      "gold_node": "brand:Edifier",
+      "gold_value": "Edifier",
+      "question_zh": "与 SKU-3C-031 同子类目的指定商品 SKU-3C-013 属于什么品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-172",
+      "group_sku": "SKU-3C-032",
+      "hops": 3,
+      "start_node": "sku:SKU-3C-032",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-3C-004"
+      },
+      "gold_node": "brand:UGREEN",
+      "gold_value": "UGREEN",
+      "question_zh": "与 SKU-3C-032 同子类目的指定商品 SKU-3C-004 属于什么品牌？",
+      "split": "val"
+    },
+    {
+      "id": "MH-173",
+      "group_sku": "SKU-3C-033",
+      "hops": 3,
+      "start_node": "sku:SKU-3C-033",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-3C-002"
+      },
+      "gold_node": "brand:UGREEN",
+      "gold_value": "UGREEN",
+      "question_zh": "与 SKU-3C-033 同子类目的指定商品 SKU-3C-002 属于什么品牌？",
+      "split": "test"
+    },
+    {
+      "id": "MH-174",
+      "group_sku": "SKU-3C-034",
+      "hops": 3,
+      "start_node": "sku:SKU-3C-034",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-3C-002"
+      },
+      "gold_node": "brand:UGREEN",
+      "gold_value": "UGREEN",
+      "question_zh": "与 SKU-3C-034 同子类目的指定商品 SKU-3C-002 属于什么品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-175",
+      "group_sku": "SKU-3C-035",
+      "hops": 3,
+      "start_node": "sku:SKU-3C-035",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-3C-001"
+      },
+      "gold_node": "brand:UGREEN",
+      "gold_value": "UGREEN",
+      "question_zh": "与 SKU-3C-035 同子类目的指定商品 SKU-3C-001 属于什么品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-176",
+      "group_sku": "SKU-APP-001",
+      "hops": 3,
+      "start_node": "sku:SKU-APP-001",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-APP-009"
+      },
+      "gold_node": "brand:Decathlon",
+      "gold_value": "Decathlon",
+      "question_zh": "与 SKU-APP-001 同子类目的指定商品 SKU-APP-009 属于什么品牌？",
+      "split": "test"
+    },
+    {
+      "id": "MH-177",
+      "group_sku": "SKU-APP-002",
+      "hops": 3,
+      "start_node": "sku:SKU-APP-002",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-APP-012"
+      },
+      "gold_node": "brand:MUJI",
+      "gold_value": "MUJI",
+      "question_zh": "与 SKU-APP-002 同子类目的指定商品 SKU-APP-012 属于什么品牌？",
+      "split": "test"
+    },
+    {
+      "id": "MH-178",
+      "group_sku": "SKU-APP-003",
+      "hops": 3,
+      "start_node": "sku:SKU-APP-003",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-APP-004"
+      },
+      "gold_node": "brand:Camel",
+      "gold_value": "Camel",
+      "question_zh": "与 SKU-APP-003 同子类目的指定商品 SKU-APP-004 属于什么品牌？",
+      "split": "val"
+    },
+    {
+      "id": "MH-179",
+      "group_sku": "SKU-APP-004",
+      "hops": 3,
+      "start_node": "sku:SKU-APP-004",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-APP-003"
+      },
+      "gold_node": "brand:Pelliot",
+      "gold_value": "Pelliot",
+      "question_zh": "与 SKU-APP-004 同子类目的指定商品 SKU-APP-003 属于什么品牌？",
+      "split": "test"
+    },
+    {
+      "id": "MH-180",
+      "group_sku": "SKU-APP-005",
+      "hops": 3,
+      "start_node": "sku:SKU-APP-005",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-APP-006"
+      },
+      "gold_node": "brand:Kailas",
+      "gold_value": "Kailas",
+      "question_zh": "与 SKU-APP-005 同子类目的指定商品 SKU-APP-006 属于什么品牌？",
+      "split": "test"
+    },
+    {
+      "id": "MH-181",
+      "group_sku": "SKU-APP-006",
+      "hops": 3,
+      "start_node": "sku:SKU-APP-006",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-APP-005"
+      },
+      "gold_node": "brand:Camel",
+      "gold_value": "Camel",
+      "question_zh": "与 SKU-APP-006 同子类目的指定商品 SKU-APP-005 属于什么品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-182",
+      "group_sku": "SKU-APP-007",
+      "hops": 3,
+      "start_node": "sku:SKU-APP-007",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-APP-005"
+      },
+      "gold_node": "brand:Camel",
+      "gold_value": "Camel",
+      "question_zh": "与 SKU-APP-007 同子类目的指定商品 SKU-APP-005 属于什么品牌？",
+      "split": "test"
+    },
+    {
+      "id": "MH-183",
+      "group_sku": "SKU-APP-008",
+      "hops": 3,
+      "start_node": "sku:SKU-APP-008",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-APP-005"
+      },
+      "gold_node": "brand:Camel",
+      "gold_value": "Camel",
+      "question_zh": "与 SKU-APP-008 同子类目的指定商品 SKU-APP-005 属于什么品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-184",
+      "group_sku": "SKU-APP-009",
+      "hops": 3,
+      "start_node": "sku:SKU-APP-009",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-APP-001"
+      },
+      "gold_node": "brand:Uniqlo",
+      "gold_value": "Uniqlo",
+      "question_zh": "与 SKU-APP-009 同子类目的指定商品 SKU-APP-001 属于什么品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-185",
+      "group_sku": "SKU-APP-010",
+      "hops": 3,
+      "start_node": "sku:SKU-APP-010",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-APP-001"
+      },
+      "gold_node": "brand:Uniqlo",
+      "gold_value": "Uniqlo",
+      "question_zh": "与 SKU-APP-010 同子类目的指定商品 SKU-APP-001 属于什么品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-186",
+      "group_sku": "SKU-APP-011",
+      "hops": 3,
+      "start_node": "sku:SKU-APP-011",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-APP-003"
+      },
+      "gold_node": "brand:Pelliot",
+      "gold_value": "Pelliot",
+      "question_zh": "与 SKU-APP-011 同子类目的指定商品 SKU-APP-003 属于什么品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-187",
+      "group_sku": "SKU-APP-012",
+      "hops": 3,
+      "start_node": "sku:SKU-APP-012",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-APP-002"
+      },
+      "gold_node": "brand:Uniqlo",
+      "gold_value": "Uniqlo",
+      "question_zh": "与 SKU-APP-012 同子类目的指定商品 SKU-APP-002 属于什么品牌？",
+      "split": "val"
+    },
+    {
+      "id": "MH-188",
+      "group_sku": "SKU-APP-013",
+      "hops": 3,
+      "start_node": "sku:SKU-APP-013",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-APP-002"
+      },
+      "gold_node": "brand:Uniqlo",
+      "gold_value": "Uniqlo",
+      "question_zh": "与 SKU-APP-013 同子类目的指定商品 SKU-APP-002 属于什么品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-189",
+      "group_sku": "SKU-APP-014",
+      "hops": 3,
+      "start_node": "sku:SKU-APP-014",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-APP-015"
+      },
+      "gold_node": "brand:Gramicci",
+      "gold_value": "Gramicci",
+      "question_zh": "与 SKU-APP-014 同子类目的指定商品 SKU-APP-015 属于什么品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-190",
+      "group_sku": "SKU-APP-015",
+      "hops": 3,
+      "start_node": "sku:SKU-APP-015",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-APP-014"
+      },
+      "gold_node": "brand:Dickies",
+      "gold_value": "Dickies",
+      "question_zh": "与 SKU-APP-015 同子类目的指定商品 SKU-APP-014 属于什么品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-191",
+      "group_sku": "SKU-APP-016",
+      "hops": 3,
+      "start_node": "sku:SKU-APP-016",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-APP-014"
+      },
+      "gold_node": "brand:Dickies",
+      "gold_value": "Dickies",
+      "question_zh": "与 SKU-APP-016 同子类目的指定商品 SKU-APP-014 属于什么品牌？",
+      "split": "val"
+    },
+    {
+      "id": "MH-192",
+      "group_sku": "SKU-SKN-001",
+      "hops": 3,
+      "start_node": "sku:SKU-SKN-001",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-SKN-003"
+      },
+      "gold_node": "brand:LaRoche",
+      "gold_value": "LaRoche",
+      "question_zh": "与 SKU-SKN-001 同子类目的指定商品 SKU-SKN-003 属于什么品牌？",
+      "split": "val"
+    },
+    {
+      "id": "MH-193",
+      "group_sku": "SKU-SKN-002",
+      "hops": 3,
+      "start_node": "sku:SKU-SKN-002",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-SKN-005"
+      },
+      "gold_node": "brand:Freeplus",
+      "gold_value": "Freeplus",
+      "question_zh": "与 SKU-SKN-002 同子类目的指定商品 SKU-SKN-005 属于什么品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-194",
+      "group_sku": "SKU-SKN-003",
+      "hops": 3,
+      "start_node": "sku:SKU-SKN-003",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-SKN-001"
+      },
+      "gold_node": "brand:CeraVe",
+      "gold_value": "CeraVe",
+      "question_zh": "与 SKU-SKN-003 同子类目的指定商品 SKU-SKN-001 属于什么品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-195",
+      "group_sku": "SKU-SKN-004",
+      "hops": 3,
+      "start_node": "sku:SKU-SKN-004",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-SKN-001"
+      },
+      "gold_node": "brand:CeraVe",
+      "gold_value": "CeraVe",
+      "question_zh": "与 SKU-SKN-004 同子类目的指定商品 SKU-SKN-001 属于什么品牌？",
+      "split": "val"
+    },
+    {
+      "id": "MH-196",
+      "group_sku": "SKU-SKN-005",
+      "hops": 3,
+      "start_node": "sku:SKU-SKN-005",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-SKN-002"
+      },
+      "gold_node": "brand:CeraVe",
+      "gold_value": "CeraVe",
+      "question_zh": "与 SKU-SKN-005 同子类目的指定商品 SKU-SKN-002 属于什么品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-197",
+      "group_sku": "SKU-SKN-006",
+      "hops": 3,
+      "start_node": "sku:SKU-SKN-006",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-SKN-007"
+      },
+      "gold_node": "brand:Anessa",
+      "gold_value": "Anessa",
+      "question_zh": "与 SKU-SKN-006 同子类目的指定商品 SKU-SKN-007 属于什么品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-198",
+      "group_sku": "SKU-SKN-007",
+      "hops": 3,
+      "start_node": "sku:SKU-SKN-007",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-SKN-006"
+      },
+      "gold_node": "brand:Mistine",
+      "gold_value": "Mistine",
+      "question_zh": "与 SKU-SKN-007 同子类目的指定商品 SKU-SKN-006 属于什么品牌？",
+      "split": "test"
+    },
+    {
+      "id": "MH-199",
+      "group_sku": "SKU-SKN-008",
+      "hops": 3,
+      "start_node": "sku:SKU-SKN-008",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-SKN-009"
+      },
+      "gold_node": "brand:KiehlS",
+      "gold_value": "KiehlS",
+      "question_zh": "与 SKU-SKN-008 同子类目的指定商品 SKU-SKN-009 属于什么品牌？",
+      "split": "train"
+    },
+    {
+      "id": "MH-200",
+      "group_sku": "SKU-SKN-009",
+      "hops": 3,
+      "start_node": "sku:SKU-SKN-009",
+      "relation_template": [
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_brand"
+      ],
+      "target_type": "brand",
+      "anchor_constraints": {
+        "2": "sku:SKU-SKN-008"
+      },
+      "gold_node": "brand:HadaLabo",
+      "gold_value": "HadaLabo",
+      "question_zh": "与 SKU-SKN-009 同子类目的指定商品 SKU-SKN-008 属于什么品牌？",
+      "split": "val"
+    },
+    {
+      "id": "MH-201",
+      "group_sku": "SKU-3C-001",
+      "hops": 3,
+      "start_node": "order:ORD-20261001-001",
+      "relation_template": [
+        "ordered_sku",
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "订单 ORD-20261001-001 关联商品的上级大类是什么？",
+      "split": "val"
+    },
+    {
+      "id": "MH-202",
+      "group_sku": "SKU-3C-005",
+      "hops": 3,
+      "start_node": "order:ORD-20261001-002",
+      "relation_template": [
+        "ordered_sku",
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "订单 ORD-20261001-002 关联商品的上级大类是什么？",
+      "split": "train"
+    },
+    {
+      "id": "MH-203",
+      "group_sku": "SKU-APP-003",
+      "hops": 3,
+      "start_node": "order:ORD-20261001-003",
+      "relation_template": [
+        "ordered_sku",
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:apparel",
+      "gold_value": "服饰鞋包",
+      "question_zh": "订单 ORD-20261001-003 关联商品的上级大类是什么？",
+      "split": "val"
+    },
+    {
+      "id": "MH-204",
+      "group_sku": "SKU-3C-012",
+      "hops": 3,
+      "start_node": "order:ORD-20261001-004",
+      "relation_template": [
+        "ordered_sku",
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "订单 ORD-20261001-004 关联商品的上级大类是什么？",
+      "split": "train"
+    },
+    {
+      "id": "MH-205",
+      "group_sku": "SKU-3C-018",
+      "hops": 3,
+      "start_node": "order:ORD-20261001-005",
+      "relation_template": [
+        "ordered_sku",
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "订单 ORD-20261001-005 关联商品的上级大类是什么？",
+      "split": "train"
+    },
+    {
+      "id": "MH-206",
+      "group_sku": "SKU-SKN-001",
+      "hops": 3,
+      "start_node": "order:ORD-20261001-006",
+      "relation_template": [
+        "ordered_sku",
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:skincare",
+      "gold_value": "美妆个护",
+      "question_zh": "订单 ORD-20261001-006 关联商品的上级大类是什么？",
+      "split": "val"
+    },
+    {
+      "id": "MH-207",
+      "group_sku": "SKU-3C-002",
+      "hops": 3,
+      "start_node": "order:ORD-20261001-007",
+      "relation_template": [
+        "ordered_sku",
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "订单 ORD-20261001-007 关联商品的上级大类是什么？",
+      "split": "train"
+    },
+    {
+      "id": "MH-208",
+      "group_sku": "SKU-APP-005",
+      "hops": 3,
+      "start_node": "order:ORD-20261001-008",
+      "relation_template": [
+        "ordered_sku",
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:apparel",
+      "gold_value": "服饰鞋包",
+      "question_zh": "订单 ORD-20261001-008 关联商品的上级大类是什么？",
+      "split": "test"
+    },
+    {
+      "id": "MH-209",
+      "group_sku": "SKU-3C-024",
+      "hops": 3,
+      "start_node": "order:ORD-20261001-009",
+      "relation_template": [
+        "ordered_sku",
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:3c",
+      "gold_value": "3C数码",
+      "question_zh": "订单 ORD-20261001-009 关联商品的上级大类是什么？",
+      "split": "train"
+    },
+    {
+      "id": "MH-210",
+      "group_sku": "SKU-SKN-006",
+      "hops": 3,
+      "start_node": "order:ORD-20261001-010",
+      "relation_template": [
+        "ordered_sku",
+        "belongs_to_subcat",
+        "belongs_to_parent"
+      ],
+      "target_type": "parent_category",
+      "anchor_constraints": {},
+      "gold_node": "parent:skincare",
+      "gold_value": "美妆个护",
+      "question_zh": "订单 ORD-20261001-010 关联商品的上级大类是什么？",
+      "split": "train"
+    },
+    {
+      "id": "MH-211",
+      "group_sku": "SKU-3C-001",
+      "hops": 3,
+      "start_node": "order:ORD-20261001-001",
+      "relation_template": [
+        "refs_rule",
+        "depends_on",
+        "rule_anchor"
+      ],
+      "target_type": "anchor_field",
+      "anchor_constraints": {
+        "1": "rule:RULE-INS-01"
+      },
+      "gold_node": "anchor:signed_at",
+      "gold_value": "signed_at",
+      "question_zh": "订单 ORD-20261001-001 运费险规则所依赖的前置规则起算字段是什么？",
+      "split": "val"
+    },
+    {
+      "id": "MH-212",
+      "group_sku": "SKU-APP-003",
+      "hops": 3,
+      "start_node": "order:ORD-20261001-003",
+      "relation_template": [
+        "refs_rule",
+        "depends_on",
+        "rule_anchor"
+      ],
+      "target_type": "anchor_field",
+      "anchor_constraints": {
+        "1": "rule:RULE-INS-01"
+      },
+      "gold_node": "anchor:signed_at",
+      "gold_value": "signed_at",
+      "question_zh": "订单 ORD-20261001-003 运费险规则所依赖的前置规则起算字段是什么？",
+      "split": "val"
+    },
+    {
+      "id": "MH-213",
+      "group_sku": "SKU-3C-018",
+      "hops": 3,
+      "start_node": "order:ORD-20261001-005",
+      "relation_template": [
+        "refs_rule",
+        "depends_on",
+        "rule_anchor"
+      ],
+      "target_type": "anchor_field",
+      "anchor_constraints": {
+        "1": "rule:RULE-INS-01"
+      },
+      "gold_node": "anchor:signed_at",
+      "gold_value": "signed_at",
+      "question_zh": "订单 ORD-20261001-005 运费险规则所依赖的前置规则起算字段是什么？",
+      "split": "train"
+    },
+    {
+      "id": "MH-214",
+      "group_sku": "SKU-SKN-001",
+      "hops": 3,
+      "start_node": "order:ORD-20261001-006",
+      "relation_template": [
+        "refs_rule",
+        "depends_on",
+        "rule_anchor"
+      ],
+      "target_type": "anchor_field",
+      "anchor_constraints": {
+        "1": "rule:RULE-INS-01"
+      },
+      "gold_node": "anchor:signed_at",
+      "gold_value": "signed_at",
+      "question_zh": "订单 ORD-20261001-006 运费险规则所依赖的前置规则起算字段是什么？",
+      "split": "val"
+    },
+    {
+      "id": "MH-215",
+      "group_sku": "SKU-3C-002",
+      "hops": 3,
+      "start_node": "order:ORD-20261001-007",
+      "relation_template": [
+        "refs_rule",
+        "depends_on",
+        "rule_anchor"
+      ],
+      "target_type": "anchor_field",
+      "anchor_constraints": {
+        "1": "rule:RULE-INS-01"
+      },
+      "gold_node": "anchor:signed_at",
+      "gold_value": "signed_at",
+      "question_zh": "订单 ORD-20261001-007 运费险规则所依赖的前置规则起算字段是什么？",
+      "split": "train"
+    },
+    {
+      "id": "MH-216",
+      "group_sku": "SKU-3C-024",
+      "hops": 3,
+      "start_node": "order:ORD-20261001-009",
+      "relation_template": [
+        "refs_rule",
+        "depends_on",
+        "rule_anchor"
+      ],
+      "target_type": "anchor_field",
+      "anchor_constraints": {
+        "1": "rule:RULE-INS-01"
+      },
+      "gold_node": "anchor:signed_at",
+      "gold_value": "signed_at",
+      "question_zh": "订单 ORD-20261001-009 运费险规则所依赖的前置规则起算字段是什么？",
+      "split": "train"
+    },
+    {
+      "id": "MH-217",
+      "group_sku": "SKU-SKN-006",
+      "hops": 3,
+      "start_node": "order:ORD-20261001-010",
+      "relation_template": [
+        "refs_rule",
+        "depends_on",
+        "rule_anchor"
+      ],
+      "target_type": "anchor_field",
+      "anchor_constraints": {
+        "1": "rule:RULE-INS-01"
+      },
+      "gold_node": "anchor:signed_at",
+      "gold_value": "signed_at",
+      "question_zh": "订单 ORD-20261001-010 运费险规则所依赖的前置规则起算字段是什么？",
+      "split": "train"
+    },
+    {
+      "id": "MH-218",
+      "group_sku": "SKU-3C-001",
+      "hops": 4,
+      "start_node": "order:ORD-20261001-001",
+      "relation_template": [
+        "ordered_sku",
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_final_price"
+      ],
+      "target_type": "price",
+      "anchor_constraints": {
+        "3": "sku:SKU-3C-014"
+      },
+      "gold_node": "price:29.9",
+      "gold_value": "¥29.9",
+      "question_zh": "订单 ORD-20261001-001 购买商品同子类目的 SKU-3C-014（TOMTOC 17.3寸防震游戏本电脑包）当前到手价是多少？",
+      "split": "val"
+    },
+    {
+      "id": "MH-219",
+      "group_sku": "SKU-3C-005",
+      "hops": 4,
+      "start_node": "order:ORD-20261001-002",
+      "relation_template": [
+        "ordered_sku",
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_final_price"
+      ],
+      "target_type": "price",
+      "anchor_constraints": {
+        "3": "sku:SKU-3C-002"
+      },
+      "gold_node": "price:199.0",
+      "gold_value": "¥199.0",
+      "question_zh": "订单 ORD-20261001-002 购买商品同子类目的 SKU-3C-002（绿联100W氮化镓四口充电器）当前到手价是多少？",
+      "split": "test"
+    },
+    {
+      "id": "MH-220",
+      "group_sku": "SKU-APP-003",
+      "hops": 4,
+      "start_node": "order:ORD-20261001-003",
+      "relation_template": [
+        "ordered_sku",
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_final_price"
+      ],
+      "target_type": "price",
+      "anchor_constraints": {
+        "3": "sku:SKU-APP-004"
+      },
+      "gold_node": "price:159.0",
+      "gold_value": "¥159.0",
+      "question_zh": "订单 ORD-20261001-003 购买商品同子类目的 SKU-APP-004（骆驼重磅纯棉复古连帽卫衣）当前到手价是多少？",
+      "split": "val"
+    },
+    {
+      "id": "MH-221",
+      "group_sku": "SKU-3C-012",
+      "hops": 4,
+      "start_node": "order:ORD-20261001-004",
+      "relation_template": [
+        "ordered_sku",
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_final_price"
+      ],
+      "target_type": "price",
+      "anchor_constraints": {
+        "3": "sku:SKU-3C-007"
+      },
+      "gold_node": "price:159.0",
+      "gold_value": "¥159.0",
+      "question_zh": "订单 ORD-20261001-004 购买商品同子类目的 SKU-3C-007（倍思Bowie主动降噪头戴耳机）当前到手价是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-222",
+      "group_sku": "SKU-3C-018",
+      "hops": 4,
+      "start_node": "order:ORD-20261001-005",
+      "relation_template": [
+        "ordered_sku",
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_final_price"
+      ],
+      "target_type": "price",
+      "anchor_constraints": {
+        "3": "sku:SKU-3C-019"
+      },
+      "gold_node": "price:299.0",
+      "gold_value": "¥299.0",
+      "question_zh": "订单 ORD-20261001-005 购买商品同子类目的 SKU-3C-019（VGN S99三模客制化机械键盘）当前到手价是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-223",
+      "group_sku": "SKU-SKN-001",
+      "hops": 4,
+      "start_node": "order:ORD-20261001-006",
+      "relation_template": [
+        "ordered_sku",
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_final_price"
+      ],
+      "target_type": "price",
+      "anchor_constraints": {
+        "3": "sku:SKU-SKN-003"
+      },
+      "gold_node": "price:129.0",
+      "gold_value": "¥129.0",
+      "question_zh": "订单 ORD-20261001-006 购买商品同子类目的 SKU-SKN-003（理肤泉B5多效修护保湿面霜）当前到手价是多少？",
+      "split": "val"
+    },
+    {
+      "id": "MH-224",
+      "group_sku": "SKU-3C-002",
+      "hops": 4,
+      "start_node": "order:ORD-20261001-007",
+      "relation_template": [
+        "ordered_sku",
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_final_price"
+      ],
+      "target_type": "price",
+      "anchor_constraints": {
+        "3": "sku:SKU-3C-005"
+      },
+      "gold_node": "price:79.0",
+      "gold_value": "¥79.0",
+      "question_zh": "订单 ORD-20261001-007 购买商品同子类目的 SKU-3C-005（倍思65W氮化镓快充头）当前到手价是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-225",
+      "group_sku": "SKU-APP-005",
+      "hops": 4,
+      "start_node": "order:ORD-20261001-008",
+      "relation_template": [
+        "ordered_sku",
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_final_price"
+      ],
+      "target_type": "price",
+      "anchor_constraints": {
+        "3": "sku:SKU-APP-006"
+      },
+      "gold_node": "price:729.0",
+      "gold_value": "¥729.0",
+      "question_zh": "订单 ORD-20261001-008 购买商品同子类目的 SKU-APP-006（凯乐石轻量徒步硬壳冲锋衣）当前到手价是多少？",
+      "split": "test"
+    },
+    {
+      "id": "MH-226",
+      "group_sku": "SKU-3C-024",
+      "hops": 4,
+      "start_node": "order:ORD-20261001-009",
+      "relation_template": [
+        "ordered_sku",
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_final_price"
+      ],
+      "target_type": "price",
+      "anchor_constraints": {
+        "3": "sku:SKU-3C-008"
+      },
+      "gold_node": "price:109.0",
+      "gold_value": "¥109.0",
+      "question_zh": "订单 ORD-20261001-009 购买商品同子类目的 SKU-3C-008（倍思20000mAh数显移动电源）当前到手价是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-227",
+      "group_sku": "SKU-SKN-006",
+      "hops": 4,
+      "start_node": "order:ORD-20261001-010",
+      "relation_template": [
+        "ordered_sku",
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_final_price"
+      ],
+      "target_type": "price",
+      "anchor_constraints": {
+        "3": "sku:SKU-SKN-007"
+      },
+      "gold_node": "price:179.0",
+      "gold_value": "¥179.0",
+      "question_zh": "订单 ORD-20261001-010 购买商品同子类目的 SKU-SKN-007（安热沙小金瓶防水防晒霜SPF50+）当前到手价是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-228",
+      "group_sku": "SKU-3C-001",
+      "hops": 4,
+      "start_node": "brand:UGREEN",
+      "relation_template": [
+        "brand_has_sku",
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_final_price"
+      ],
+      "target_type": "price",
+      "anchor_constraints": {
+        "1": "sku:SKU-3C-001",
+        "3": "sku:SKU-3C-035"
+      },
+      "gold_node": "price:109.0",
+      "gold_value": "¥109.0",
+      "question_zh": "品牌 UGREEN 商品 SKU-3C-001 同子类目的另一商品 SKU-3C-035 当前到手价是多少？",
+      "split": "val"
+    },
+    {
+      "id": "MH-229",
+      "group_sku": "SKU-3C-002",
+      "hops": 4,
+      "start_node": "brand:UGREEN",
+      "relation_template": [
+        "brand_has_sku",
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_final_price"
+      ],
+      "target_type": "price",
+      "anchor_constraints": {
+        "1": "sku:SKU-3C-002",
+        "3": "sku:SKU-3C-034"
+      },
+      "gold_node": "price:389.0",
+      "gold_value": "¥389.0",
+      "question_zh": "品牌 UGREEN 商品 SKU-3C-002 同子类目的另一商品 SKU-3C-034 当前到手价是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-230",
+      "group_sku": "SKU-3C-003",
+      "hops": 4,
+      "start_node": "brand:UGREEN",
+      "relation_template": [
+        "brand_has_sku",
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_final_price"
+      ],
+      "target_type": "price",
+      "anchor_constraints": {
+        "1": "sku:SKU-3C-003",
+        "3": "sku:SKU-3C-028"
+      },
+      "gold_node": "price:289.0",
+      "gold_value": "¥289.0",
+      "question_zh": "品牌 UGREEN 商品 SKU-3C-003 同子类目的另一商品 SKU-3C-028 当前到手价是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-231",
+      "group_sku": "SKU-3C-004",
+      "hops": 4,
+      "start_node": "brand:UGREEN",
+      "relation_template": [
+        "brand_has_sku",
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_final_price"
+      ],
+      "target_type": "price",
+      "anchor_constraints": {
+        "1": "sku:SKU-3C-004",
+        "3": "sku:SKU-3C-032"
+      },
+      "gold_node": "price:59.0",
+      "gold_value": "¥59.0",
+      "question_zh": "品牌 UGREEN 商品 SKU-3C-004 同子类目的另一商品 SKU-3C-032 当前到手价是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-232",
+      "group_sku": "SKU-3C-005",
+      "hops": 4,
+      "start_node": "brand:Baseus",
+      "relation_template": [
+        "brand_has_sku",
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_final_price"
+      ],
+      "target_type": "price",
+      "anchor_constraints": {
+        "1": "sku:SKU-3C-005",
+        "3": "sku:SKU-3C-034"
+      },
+      "gold_node": "price:389.0",
+      "gold_value": "¥389.0",
+      "question_zh": "品牌 Baseus 商品 SKU-3C-005 同子类目的另一商品 SKU-3C-034 当前到手价是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-233",
+      "group_sku": "SKU-3C-006",
+      "hops": 4,
+      "start_node": "brand:Baseus",
+      "relation_template": [
+        "brand_has_sku",
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_final_price"
+      ],
+      "target_type": "price",
+      "anchor_constraints": {
+        "1": "sku:SKU-3C-006",
+        "3": "sku:SKU-3C-028"
+      },
+      "gold_node": "price:289.0",
+      "gold_value": "¥289.0",
+      "question_zh": "品牌 Baseus 商品 SKU-3C-006 同子类目的另一商品 SKU-3C-028 当前到手价是多少？",
+      "split": "val"
+    },
+    {
+      "id": "MH-234",
+      "group_sku": "SKU-3C-007",
+      "hops": 4,
+      "start_node": "brand:Baseus",
+      "relation_template": [
+        "brand_has_sku",
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_final_price"
+      ],
+      "target_type": "price",
+      "anchor_constraints": {
+        "1": "sku:SKU-3C-007",
+        "3": "sku:SKU-3C-023"
+      },
+      "gold_node": "price:399.0",
+      "gold_value": "¥399.0",
+      "question_zh": "品牌 Baseus 商品 SKU-3C-007 同子类目的另一商品 SKU-3C-023 当前到手价是多少？",
+      "split": "test"
+    },
+    {
+      "id": "MH-235",
+      "group_sku": "SKU-3C-008",
+      "hops": 4,
+      "start_node": "brand:Baseus",
+      "relation_template": [
+        "brand_has_sku",
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_final_price"
+      ],
+      "target_type": "price",
+      "anchor_constraints": {
+        "1": "sku:SKU-3C-008",
+        "3": "sku:SKU-3C-026"
+      },
+      "gold_node": "price:139.0",
+      "gold_value": "¥139.0",
+      "question_zh": "品牌 Baseus 商品 SKU-3C-008 同子类目的另一商品 SKU-3C-026 当前到手价是多少？",
+      "split": "test"
+    },
+    {
+      "id": "MH-236",
+      "group_sku": "SKU-3C-009",
+      "hops": 4,
+      "start_node": "brand:Anker",
+      "relation_template": [
+        "brand_has_sku",
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_final_price"
+      ],
+      "target_type": "price",
+      "anchor_constraints": {
+        "1": "sku:SKU-3C-009",
+        "3": "sku:SKU-3C-034"
+      },
+      "gold_node": "price:389.0",
+      "gold_value": "¥389.0",
+      "question_zh": "品牌 Anker 商品 SKU-3C-009 同子类目的另一商品 SKU-3C-034 当前到手价是多少？",
+      "split": "train"
+    },
+    {
+      "id": "MH-237",
+      "group_sku": "SKU-3C-010",
+      "hops": 4,
+      "start_node": "brand:Anker",
+      "relation_template": [
+        "brand_has_sku",
+        "belongs_to_subcat",
+        "subcat_has_sku",
+        "has_final_price"
+      ],
+      "target_type": "price",
+      "anchor_constraints": {
+        "1": "sku:SKU-3C-010",
+        "3": "sku:SKU-3C-026"
+      },
+      "gold_node": "price:139.0",
+      "gold_value": "¥139.0",
+      "question_zh": "品牌 Anker 商品 SKU-3C-010 同子类目的另一商品 SKU-3C-026 当前到手价是多少？",
+      "split": "train"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "rule_id": "RULE-RET-7D",
+    "name": "7天无理由退货规则",
+    "window_hours": 168.0,
+    "anchor_field": "signed_at",
+    "requires_unopened": true,
+    "depends_on": null,
+    "description": "签收起168小时内且商品完好未拆封可申请无理由退货。"
+  },
+  {
+    "rule_id": "RULE-PG-15D",
+    "name": "15天价格保护补差规则",
+    "window_hours": 360.0,
+    "anchor_field": "paid_at",
+    "requires_unopened": false,
+    "depends_on": null,
+    "description": "支付起360小时内若当前到手价低于实付价，可申请退还差额。"
+  },
+  {
+    "rule_id": "RULE-INS-01",
+    "name": "运费险赔付规则",
+    "window_hours": 168.0,
+    "anchor_field": "signed_at",
+    "requires_unopened": true,
+    "depends_on": "RULE-RET-7D",
+    "description": "依赖RULE-RET-7D，符合退货条件且含运费险时免退货运费。"
+  }
+]

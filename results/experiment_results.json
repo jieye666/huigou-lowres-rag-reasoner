@@ -1,0 +1,1339 @@
+{
+  "generated_at": "2026-12-24 21:43:58",
+  "catalog_summary": {
+    "skus": 60,
+    "brands": 48,
+    "subcategories": 17,
+    "orders": 10,
+    "rules": 3
+  },
+  "exp1_lowres_rag": {
+    "encoder_3g": {
+      "label": "3-gram 对比编码器（盲凑Top-3基线）",
+      "total_questions": 236,
+      "vocab_dim": 153,
+      "param_count": 2601,
+      "loss_history": [
+        48.1646,
+        9.2648,
+        3.5101,
+        2.0553,
+        1.4357
+      ],
+      "overall": {
+        "mono": {
+          "ok": 188,
+          "wrong": 48,
+          "abstain": 0,
+          "acc": 0.7966,
+          "error_rate": 0.2034,
+          "abstain_rate": 0.0
+        },
+        "rerank": {
+          "ok": 180,
+          "wrong": 56,
+          "abstain": 0,
+          "top1_hit": 180,
+          "recall_k": 228,
+          "acc": 0.7627,
+          "error_rate": 0.2373,
+          "abstain_rate": 0.0
+        },
+        "rerank_verify": {
+          "ok": 136,
+          "wrong": 2,
+          "abstain": 98,
+          "acc": 0.5763,
+          "error_rate": 0.0085,
+          "abstain_rate": 0.4153
+        },
+        "rerank_verify_retry": {
+          "ok": 140,
+          "wrong": 4,
+          "abstain": 92,
+          "retried_saved": 4,
+          "acc": 0.5932,
+          "error_rate": 0.0169,
+          "abstain_rate": 0.3898
+        }
+      },
+      "by_expression": {
+        "base": {
+          "mono": {
+            "ok": 94,
+            "wrong": 24,
+            "abstain": 0
+          },
+          "rerank": {
+            "ok": 114,
+            "wrong": 4,
+            "abstain": 0
+          },
+          "rerank_verify": {
+            "ok": 114,
+            "wrong": 0,
+            "abstain": 4
+          },
+          "rerank_verify_retry": {
+            "ok": 118,
+            "wrong": 0,
+            "abstain": 0
+          }
+        },
+        "paraphrase": {
+          "mono": {
+            "ok": 94,
+            "wrong": 24,
+            "abstain": 0
+          },
+          "rerank": {
+            "ok": 66,
+            "wrong": 52,
+            "abstain": 0
+          },
+          "rerank_verify": {
+            "ok": 22,
+            "wrong": 2,
+            "abstain": 94
+          },
+          "rerank_verify_retry": {
+            "ok": 22,
+            "wrong": 4,
+            "abstain": 92
+          }
+        }
+      },
+      "brand_breakdown": {
+        "multi_sku_total": 72,
+        "multi_sku_mono_ok": 24,
+        "multi_sku_rerank_ok": 48,
+        "single_sku_total": 164,
+        "single_sku_mono_ok": 164,
+        "single_sku_rerank_ok": 132
+      },
+      "field_swap_test": {
+        "tested": 140,
+        "detected": 140,
+        "fixed": 140,
+        "fix_rate": 1.0
+      },
+      "k_curve": [
+        {
+          "k": "1",
+          "k_num": 1,
+          "recall_count": 188,
+          "recall_rate": 0.7966,
+          "top1_count": 188,
+          "top1_rate": 0.7966
+        },
+        {
+          "k": "2",
+          "k_num": 2,
+          "recall_count": 216,
+          "recall_rate": 0.9153,
+          "top1_count": 200,
+          "top1_rate": 0.8475
+        },
+        {
+          "k": "3",
+          "k_num": 3,
+          "recall_count": 228,
+          "recall_rate": 0.9661,
+          "top1_count": 180,
+          "top1_rate": 0.7627
+        },
+        {
+          "k": "4",
+          "k_num": 4,
+          "recall_count": 236,
+          "recall_rate": 1.0,
+          "top1_count": 178,
+          "top1_rate": 0.7542
+        },
+        {
+          "k": "5",
+          "k_num": 5,
+          "recall_count": 236,
+          "recall_rate": 1.0,
+          "top1_count": 178,
+          "top1_rate": 0.7542
+        },
+        {
+          "k": "全部(60)",
+          "k_num": 60,
+          "recall_count": 236,
+          "recall_rate": 1.0,
+          "top1_count": 146,
+          "top1_rate": 0.6186
+        }
+      ],
+      "breakeven_lambda": 1.64
+    },
+    "encoder_23g": {
+      "label": "2+3-gram + 品牌约束 + 置信裕度门禁（本文）",
+      "total_questions": 236,
+      "vocab_dim": 267,
+      "param_count": 4539,
+      "loss_history": [
+        48.1646,
+        10.1085,
+        3.8313,
+        2.2303,
+        1.5518
+      ],
+      "overall": {
+        "mono": {
+          "ok": 188,
+          "wrong": 48,
+          "abstain": 0,
+          "acc": 0.7966,
+          "error_rate": 0.2034,
+          "abstain_rate": 0.0
+        },
+        "rerank": {
+          "ok": 215,
+          "wrong": 21,
+          "abstain": 0,
+          "top1_hit": 214,
+          "recall_k": 228,
+          "acc": 0.911,
+          "error_rate": 0.089,
+          "abstain_rate": 0.0
+        },
+        "rerank_verify": {
+          "ok": 120,
+          "wrong": 0,
+          "abstain": 116,
+          "acc": 0.5085,
+          "error_rate": 0.0,
+          "abstain_rate": 0.4915
+        },
+        "rerank_verify_retry": {
+          "ok": 124,
+          "wrong": 2,
+          "abstain": 110,
+          "retried_saved": 4,
+          "acc": 0.5254,
+          "error_rate": 0.0085,
+          "abstain_rate": 0.4661
+        }
+      },
+      "by_expression": {
+        "base": {
+          "mono": {
+            "ok": 94,
+            "wrong": 24,
+            "abstain": 0
+          },
+          "rerank": {
+            "ok": 114,
+            "wrong": 4,
+            "abstain": 0
+          },
+          "rerank_verify": {
+            "ok": 114,
+            "wrong": 0,
+            "abstain": 4
+          },
+          "rerank_verify_retry": {
+            "ok": 118,
+            "wrong": 0,
+            "abstain": 0
+          }
+        },
+        "paraphrase": {
+          "mono": {
+            "ok": 94,
+            "wrong": 24,
+            "abstain": 0
+          },
+          "rerank": {
+            "ok": 101,
+            "wrong": 17,
+            "abstain": 0
+          },
+          "rerank_verify": {
+            "ok": 6,
+            "wrong": 0,
+            "abstain": 112
+          },
+          "rerank_verify_retry": {
+            "ok": 6,
+            "wrong": 2,
+            "abstain": 110
+          }
+        }
+      },
+      "brand_breakdown": {
+        "multi_sku_total": 72,
+        "multi_sku_mono_ok": 24,
+        "multi_sku_rerank_ok": 51,
+        "single_sku_total": 164,
+        "single_sku_mono_ok": 164,
+        "single_sku_rerank_ok": 164
+      },
+      "field_swap_test": {
+        "tested": 124,
+        "detected": 124,
+        "fixed": 124,
+        "fix_rate": 1.0
+      },
+      "k_curve": [
+        {
+          "k": "1",
+          "k_num": 1,
+          "recall_count": 188,
+          "recall_rate": 0.7966,
+          "top1_count": 188,
+          "top1_rate": 0.7966
+        },
+        {
+          "k": "2",
+          "k_num": 2,
+          "recall_count": 216,
+          "recall_rate": 0.9153,
+          "top1_count": 200,
+          "top1_rate": 0.8475
+        },
+        {
+          "k": "3",
+          "k_num": 3,
+          "recall_count": 228,
+          "recall_rate": 0.9661,
+          "top1_count": 180,
+          "top1_rate": 0.7627
+        },
+        {
+          "k": "4",
+          "k_num": 4,
+          "recall_count": 236,
+          "recall_rate": 1.0,
+          "top1_count": 174,
+          "top1_rate": 0.7373
+        },
+        {
+          "k": "5",
+          "k_num": 5,
+          "recall_count": 236,
+          "recall_rate": 1.0,
+          "top1_count": 172,
+          "top1_rate": 0.7288
+        },
+        {
+          "k": "全部(60)",
+          "k_num": 60,
+          "recall_count": 236,
+          "recall_rate": 1.0,
+          "top1_count": 140,
+          "top1_rate": 0.5932
+        }
+      ],
+      "breakeven_lambda": 5.24
+    }
+  },
+  "exp2_calibration": {
+    "noisy_total": 68,
+    "encoder_3g": {
+      "encoder": "3-gram",
+      "vocab_dim": 153,
+      "all_drift": {
+        "uncalibrated": {
+          "total": 68,
+          "correct": 36,
+          "accuracy": 0.5294,
+          "avg_drift_l2": 3.8787,
+          "gate_accept_rate": 0.9118,
+          "update_stats": null
+        },
+        "shrinkage_calibrated": {
+          "total": 68,
+          "correct": 36,
+          "accuracy": 0.5294,
+          "avg_drift_l2": 2.7805,
+          "gate_accept_rate": 0.8824,
+          "update_stats": null
+        },
+        "calibrated_plus_update": {
+          "total": 68,
+          "correct": 36,
+          "accuracy": 0.5294,
+          "avg_drift_l2": 2.6242,
+          "gate_accept_rate": 0.8824,
+          "update_stats": {
+            "total_queries": 68,
+            "accepted_queries": 60,
+            "updated_classes": 17,
+            "conf_threshold": 0.57,
+            "update_weight": 0.25
+          }
+        }
+      },
+      "typo_noise": {
+        "uncalibrated": {
+          "total": 34,
+          "correct": 34,
+          "accuracy": 1.0,
+          "avg_drift_l2": 1.5245,
+          "gate_accept_rate": 1.0,
+          "update_stats": null
+        },
+        "shrinkage_calibrated": {
+          "total": 34,
+          "correct": 34,
+          "accuracy": 1.0,
+          "avg_drift_l2": 1.7192,
+          "gate_accept_rate": 1.0,
+          "update_stats": null
+        },
+        "calibrated_plus_update": {
+          "total": 34,
+          "correct": 34,
+          "accuracy": 1.0,
+          "avg_drift_l2": 1.3099,
+          "gate_accept_rate": 1.0,
+          "update_stats": {
+            "total_queries": 34,
+            "accepted_queries": 34,
+            "updated_classes": 17,
+            "conf_threshold": 0.57,
+            "update_weight": 0.25
+          }
+        }
+      },
+      "ood_paraphrase": {
+        "uncalibrated": {
+          "total": 34,
+          "correct": 2,
+          "accuracy": 0.0588,
+          "avg_drift_l2": 6.233,
+          "gate_accept_rate": 0.8235,
+          "update_stats": null
+        },
+        "shrinkage_calibrated": {
+          "total": 34,
+          "correct": 2,
+          "accuracy": 0.0588,
+          "avg_drift_l2": 3.8417,
+          "gate_accept_rate": 0.7647,
+          "update_stats": null
+        },
+        "calibrated_plus_update": {
+          "total": 34,
+          "correct": 2,
+          "accuracy": 0.0588,
+          "avg_drift_l2": 3.621,
+          "gate_accept_rate": 0.7647,
+          "update_stats": {
+            "total_queries": 34,
+            "accepted_queries": 26,
+            "updated_classes": 17,
+            "conf_threshold": 0.57,
+            "update_weight": 0.25
+          }
+        }
+      }
+    },
+    "encoder_23g": {
+      "encoder": "2+3-gram",
+      "vocab_dim": 267,
+      "all_drift": {
+        "uncalibrated": {
+          "total": 68,
+          "correct": 36,
+          "accuracy": 0.5294,
+          "avg_drift_l2": 3.659,
+          "gate_accept_rate": 0.8235,
+          "update_stats": null
+        },
+        "shrinkage_calibrated": {
+          "total": 68,
+          "correct": 36,
+          "accuracy": 0.5294,
+          "avg_drift_l2": 2.6607,
+          "gate_accept_rate": 0.7353,
+          "update_stats": null
+        },
+        "calibrated_plus_update": {
+          "total": 68,
+          "correct": 36,
+          "accuracy": 0.5294,
+          "avg_drift_l2": 2.5289,
+          "gate_accept_rate": 0.7941,
+          "update_stats": {
+            "total_queries": 68,
+            "accepted_queries": 50,
+            "updated_classes": 17,
+            "conf_threshold": 0.57,
+            "update_weight": 0.25
+          }
+        }
+      },
+      "typo_noise": {
+        "uncalibrated": {
+          "total": 34,
+          "correct": 34,
+          "accuracy": 1.0,
+          "avg_drift_l2": 1.2495,
+          "gate_accept_rate": 1.0,
+          "update_stats": null
+        },
+        "shrinkage_calibrated": {
+          "total": 34,
+          "correct": 34,
+          "accuracy": 1.0,
+          "avg_drift_l2": 1.6208,
+          "gate_accept_rate": 1.0,
+          "update_stats": null
+        },
+        "calibrated_plus_update": {
+          "total": 34,
+          "correct": 34,
+          "accuracy": 1.0,
+          "avg_drift_l2": 1.2345,
+          "gate_accept_rate": 1.0,
+          "update_stats": {
+            "total_queries": 34,
+            "accepted_queries": 34,
+            "updated_classes": 17,
+            "conf_threshold": 0.57,
+            "update_weight": 0.25
+          }
+        }
+      },
+      "ood_paraphrase": {
+        "uncalibrated": {
+          "total": 34,
+          "correct": 2,
+          "accuracy": 0.0588,
+          "avg_drift_l2": 6.0684,
+          "gate_accept_rate": 0.6471,
+          "update_stats": null
+        },
+        "shrinkage_calibrated": {
+          "total": 34,
+          "correct": 2,
+          "accuracy": 0.0588,
+          "avg_drift_l2": 3.7005,
+          "gate_accept_rate": 0.4706,
+          "update_stats": null
+        },
+        "calibrated_plus_update": {
+          "total": 34,
+          "correct": 2,
+          "accuracy": 0.0588,
+          "avg_drift_l2": 3.5928,
+          "gate_accept_rate": 0.5294,
+          "update_stats": {
+            "total_queries": 34,
+            "accepted_queries": 16,
+            "updated_classes": 17,
+            "conf_threshold": 0.57,
+            "update_weight": 0.25
+          }
+        }
+      }
+    }
+  },
+  "exp3_multihop_kg": {
+    "kg_stats": {
+      "num_nodes": 491,
+      "num_edges": 743,
+      "num_relations": 17,
+      "relations": [
+        "belongs_to_parent",
+        "belongs_to_subcat",
+        "brand_has_sku",
+        "depends_on",
+        "has_brand",
+        "has_final_price",
+        "has_original_price",
+        "has_spec",
+        "has_status",
+        "has_stock",
+        "ordered_sku",
+        "parent_has_subcat",
+        "refs_rule",
+        "rule_anchor",
+        "rule_window",
+        "spec_value",
+        "subcat_has_sku"
+      ],
+      "blocked_shortcut_edges": 10
+    },
+    "dataset_splits": {
+      "train": 141,
+      "val": 53,
+      "test": 43
+    },
+    "hop_distribution": {
+      "2": 140,
+      "3": 77,
+      "4": 20
+    },
+    "test_count": 43,
+    "manual_weights": [
+      0.18,
+      0.16,
+      0.22,
+      0.45,
+      0.08,
+      0.06
+    ],
+    "ga_optimization": {
+      "best_weights": [
+        0.9737,
+        0.9422,
+        0.5667,
+        0.0956,
+        0.2766,
+        0.5575
+      ],
+      "best_fitness": 0.99039,
+      "history": [
+        {
+          "generation": 1,
+          "best_fitness": 0.98971,
+          "best_acc": 1.0,
+          "best_avg_exp": 2.906
+        },
+        {
+          "generation": 2,
+          "best_fitness": 0.99022,
+          "best_acc": 1.0,
+          "best_avg_exp": 2.623
+        },
+        {
+          "generation": 3,
+          "best_fitness": 0.99039,
+          "best_acc": 1.0,
+          "best_avg_exp": 2.528
+        },
+        {
+          "generation": 4,
+          "best_fitness": 0.99039,
+          "best_acc": 1.0,
+          "best_avg_exp": 2.528
+        },
+        {
+          "generation": 5,
+          "best_fitness": 0.99039,
+          "best_acc": 1.0,
+          "best_avg_exp": 2.528
+        },
+        {
+          "generation": 6,
+          "best_fitness": 0.99039,
+          "best_acc": 1.0,
+          "best_avg_exp": 2.528
+        },
+        {
+          "generation": 7,
+          "best_fitness": 0.99039,
+          "best_acc": 1.0,
+          "best_avg_exp": 2.528
+        },
+        {
+          "generation": 8,
+          "best_fitness": 0.99039,
+          "best_acc": 1.0,
+          "best_avg_exp": 2.528
+        },
+        {
+          "generation": 9,
+          "best_fitness": 0.99039,
+          "best_acc": 1.0,
+          "best_avg_exp": 2.528
+        },
+        {
+          "generation": 10,
+          "best_fitness": 0.99039,
+          "best_acc": 1.0,
+          "best_avg_exp": 2.528
+        },
+        {
+          "generation": 11,
+          "best_fitness": 0.99039,
+          "best_acc": 1.0,
+          "best_avg_exp": 2.528
+        },
+        {
+          "generation": 12,
+          "best_fitness": 0.99039,
+          "best_acc": 1.0,
+          "best_avg_exp": 2.528
+        }
+      ]
+    },
+    "classifier_stats": {
+      "pos_samples": 343,
+      "neg_samples": 3288,
+      "weights": [
+        1.5057,
+        1.2475,
+        1.6337,
+        1.0282,
+        -1.2724,
+        -1.3421
+      ]
+    },
+    "strategies": [
+      {
+        "strategy": "BFS",
+        "total": 43,
+        "correct": 43,
+        "accuracy": 1.0,
+        "avg_expansions": 20.42,
+        "avg_success_hops": 2.49,
+        "redundant_ratio": 0.8781,
+        "avg_latency_ms": 0.037,
+        "by_hop": {
+          "2": {
+            "total": 26,
+            "correct": 26,
+            "acc": 1.0,
+            "avg_exp": 10.42
+          },
+          "3": {
+            "total": 13,
+            "correct": 13,
+            "acc": 1.0,
+            "avg_exp": 19.62
+          },
+          "4": {
+            "total": 4,
+            "correct": 4,
+            "acc": 1.0,
+            "avg_exp": 88.0
+          }
+        }
+      },
+      {
+        "strategy": "固定 A*",
+        "total": 43,
+        "correct": 43,
+        "accuracy": 1.0,
+        "avg_expansions": 2.86,
+        "avg_success_hops": 2.49,
+        "redundant_ratio": 0.1301,
+        "avg_latency_ms": 0.114,
+        "by_hop": {
+          "2": {
+            "total": 26,
+            "correct": 26,
+            "acc": 1.0,
+            "avg_exp": 2.0
+          },
+          "3": {
+            "total": 13,
+            "correct": 13,
+            "acc": 1.0,
+            "avg_exp": 3.92
+          },
+          "4": {
+            "total": 4,
+            "correct": 4,
+            "acc": 1.0,
+            "avg_exp": 5.0
+          }
+        }
+      },
+      {
+        "strategy": "固定 A* + 分类器",
+        "total": 43,
+        "correct": 43,
+        "accuracy": 1.0,
+        "avg_expansions": 2.86,
+        "avg_success_hops": 2.49,
+        "redundant_ratio": 0.1301,
+        "avg_latency_ms": 0.093,
+        "by_hop": {
+          "2": {
+            "total": 26,
+            "correct": 26,
+            "acc": 1.0,
+            "avg_exp": 2.0
+          },
+          "3": {
+            "total": 13,
+            "correct": 13,
+            "acc": 1.0,
+            "avg_exp": 3.92
+          },
+          "4": {
+            "total": 4,
+            "correct": 4,
+            "acc": 1.0,
+            "avg_exp": 5.0
+          }
+        }
+      },
+      {
+        "strategy": "遗传调参 A*",
+        "total": 43,
+        "correct": 43,
+        "accuracy": 1.0,
+        "avg_expansions": 2.49,
+        "avg_success_hops": 2.49,
+        "redundant_ratio": 0.0,
+        "avg_latency_ms": 0.114,
+        "by_hop": {
+          "2": {
+            "total": 26,
+            "correct": 26,
+            "acc": 1.0,
+            "avg_exp": 2.0
+          },
+          "3": {
+            "total": 13,
+            "correct": 13,
+            "acc": 1.0,
+            "avg_exp": 3.0
+          },
+          "4": {
+            "total": 4,
+            "correct": 4,
+            "acc": 1.0,
+            "avg_exp": 4.0
+          }
+        }
+      },
+      {
+        "strategy": "遗传 A* + 分类器",
+        "total": 43,
+        "correct": 43,
+        "accuracy": 1.0,
+        "avg_expansions": 2.49,
+        "avg_success_hops": 2.49,
+        "redundant_ratio": 0.0,
+        "avg_latency_ms": 0.124,
+        "by_hop": {
+          "2": {
+            "total": 26,
+            "correct": 26,
+            "acc": 1.0,
+            "avg_exp": 2.0
+          },
+          "3": {
+            "total": 13,
+            "correct": 13,
+            "acc": 1.0,
+            "avg_exp": 3.0
+          },
+          "4": {
+            "total": 4,
+            "correct": 4,
+            "acc": 1.0,
+            "avg_exp": 4.0
+          }
+        }
+      },
+      {
+        "strategy": "MCTS (120次)",
+        "total": 43,
+        "correct": 39,
+        "accuracy": 0.907,
+        "avg_expansions": 14.07,
+        "avg_success_hops": 2.33,
+        "redundant_ratio": 0.8545,
+        "avg_latency_ms": 0.232,
+        "by_hop": {
+          "2": {
+            "total": 26,
+            "correct": 26,
+            "acc": 1.0,
+            "avg_exp": 5.96
+          },
+          "3": {
+            "total": 13,
+            "correct": 13,
+            "acc": 1.0,
+            "avg_exp": 22.62
+          },
+          "4": {
+            "total": 4,
+            "correct": 0,
+            "acc": 0.0,
+            "avg_exp": 39.0
+          }
+        }
+      },
+      {
+        "strategy": "MCTS (350次)",
+        "total": 43,
+        "correct": 41,
+        "accuracy": 0.9535,
+        "avg_expansions": 16.47,
+        "avg_success_hops": 2.41,
+        "redundant_ratio": 0.8729,
+        "avg_latency_ms": 0.304,
+        "by_hop": {
+          "2": {
+            "total": 26,
+            "correct": 26,
+            "acc": 1.0,
+            "avg_exp": 5.96
+          },
+          "3": {
+            "total": 13,
+            "correct": 13,
+            "acc": 1.0,
+            "avg_exp": 22.62
+          },
+          "4": {
+            "total": 4,
+            "correct": 2,
+            "acc": 0.5,
+            "avg_exp": 64.75
+          }
+        }
+      }
+    ],
+    "fault_injection_case": {
+      "question_id": "MH-218",
+      "question_zh": "订单 ORD-20261001-001 购买商品同子类目的 SKU-3C-014（TOMTOC 17.3寸防震游戏本电脑包）当前到手价是多少？",
+      "gold_value": "¥29.9",
+      "normal": {
+        "algorithm": "GA A* (正常)",
+        "found": true,
+        "correct": true,
+        "answer_node": "price:29.9",
+        "answer_label": "¥29.9",
+        "hops": 4,
+        "expansions": 4,
+        "redundant": 0,
+        "latency_ms": 0.166,
+        "evidence_chain": [
+          {
+            "step": "1",
+            "src_id": "order:ORD-20261001-001",
+            "src_label": "ORD-20261001-001",
+            "relation": "ordered_sku",
+            "dst_id": "sku:SKU-3C-001",
+            "dst_label": "SKU-3C-001 绿联15.6寸防震笔记本电脑包"
+          },
+          {
+            "step": "2",
+            "src_id": "sku:SKU-3C-001",
+            "src_label": "SKU-3C-001 绿联15.6寸防震笔记本电脑包",
+            "relation": "belongs_to_subcat",
+            "dst_id": "subcat:laptop_bag",
+            "dst_label": "笔记本电脑包"
+          },
+          {
+            "step": "3",
+            "src_id": "subcat:laptop_bag",
+            "src_label": "笔记本电脑包",
+            "relation": "subcat_has_sku",
+            "dst_id": "sku:SKU-3C-014",
+            "dst_label": "SKU-3C-014 TOMTOC 17.3寸防震游戏本电脑包"
+          },
+          {
+            "step": "4",
+            "src_id": "sku:SKU-3C-014",
+            "src_label": "SKU-3C-014 TOMTOC 17.3寸防震游戏本电脑包",
+            "relation": "has_final_price",
+            "dst_id": "price:29.9",
+            "dst_label": "¥29.9"
+          }
+        ],
+        "trace_sample": [
+          {
+            "depth": 0,
+            "node": "order:ORD-20261001-001",
+            "rel": "START",
+            "score": -0.0,
+            "redundant": false
+          },
+          {
+            "depth": 1,
+            "node": "sku:SKU-3C-001",
+            "rel": "ordered_sku",
+            "score": 2.6566,
+            "redundant": false
+          },
+          {
+            "depth": 2,
+            "node": "subcat:laptop_bag",
+            "rel": "belongs_to_subcat",
+            "score": 2.7959,
+            "redundant": false
+          },
+          {
+            "depth": 3,
+            "node": "sku:SKU-3C-014",
+            "rel": "subcat_has_sku",
+            "score": 2.9353,
+            "redundant": false
+          }
+        ],
+        "fault_injection": false,
+        "blocked_events": []
+      },
+      "injected": {
+        "algorithm": "GA A* (故障注入)",
+        "found": false,
+        "correct": false,
+        "answer_node": null,
+        "answer_label": "预算耗尽（专家规则已拦截无依据输出）",
+        "hops": 0,
+        "expansions": 18,
+        "redundant": 16,
+        "latency_ms": 0.168,
+        "evidence_chain": [],
+        "trace_sample": [
+          {
+            "depth": 0,
+            "node": "order:ORD-20261001-001",
+            "rel": "START",
+            "score": -0.0,
+            "redundant": false
+          },
+          {
+            "depth": 1,
+            "node": "order_status:signed",
+            "rel": "has_status",
+            "score": 5.9827,
+            "redundant": true
+          },
+          {
+            "depth": 1,
+            "node": "rule:RULE-PG-15D",
+            "rel": "refs_rule",
+            "score": 5.7983,
+            "redundant": true
+          },
+          {
+            "depth": 2,
+            "node": "anchor:paid_at",
+            "rel": "rule_anchor",
+            "score": 6.122,
+            "redundant": true
+          },
+          {
+            "depth": 2,
+            "node": "window:360",
+            "rel": "rule_window",
+            "score": 6.122,
+            "redundant": true
+          },
+          {
+            "depth": 1,
+            "node": "rule:RULE-RET-7D",
+            "rel": "refs_rule",
+            "score": 5.7983,
+            "redundant": true
+          },
+          {
+            "depth": 2,
+            "node": "anchor:signed_at",
+            "rel": "rule_anchor",
+            "score": 6.122,
+            "redundant": true
+          },
+          {
+            "depth": 2,
+            "node": "window:168",
+            "rel": "rule_window",
+            "score": 6.122,
+            "redundant": true
+          },
+          {
+            "depth": 1,
+            "node": "rule:RULE-INS-01",
+            "rel": "refs_rule",
+            "score": 5.7752,
+            "redundant": true
+          },
+          {
+            "depth": 2,
+            "node": "anchor:signed_at",
+            "rel": "rule_anchor",
+            "score": 6.122,
+            "redundant": true
+          },
+          {
+            "depth": 2,
+            "node": "window:168",
+            "rel": "rule_window",
+            "score": 6.122,
+            "redundant": true
+          },
+          {
+            "depth": 2,
+            "node": "rule:RULE-RET-7D",
+            "rel": "depends_on",
+            "score": 5.9376,
+            "redundant": true
+          }
+        ],
+        "fault_injection": true,
+        "blocked_events": [
+          "故障注入诱导分支 has_status -> order_status:signed (人为加分+5.0，仍受终点规则约束拦截)",
+          "故障注入诱导分支 refs_rule -> rule:RULE-INS-01 (人为加分+5.0，仍受终点规则约束拦截)",
+          "故障注入诱导分支 refs_rule -> rule:RULE-PG-15D (人为加分+5.0，仍受终点规则约束拦截)"
+        ]
+      }
+    }
+  },
+  "exp4_aftersales": {
+    "rule_scaling": [
+      {
+        "rule_count": 10,
+        "baseline_scans": 20,
+        "pruned_steps": 1,
+        "compression_pct": 95.0,
+        "baseline_us": 6.78,
+        "pruned_us": 2.06,
+        "speedup": 3.3
+      },
+      {
+        "rule_count": 50,
+        "baseline_scans": 100,
+        "pruned_steps": 1,
+        "compression_pct": 99.0,
+        "baseline_us": 29.15,
+        "pruned_us": 2.57,
+        "speedup": 11.34
+      },
+      {
+        "rule_count": 100,
+        "baseline_scans": 200,
+        "pruned_steps": 1,
+        "compression_pct": 99.5,
+        "baseline_us": 58.1,
+        "pruned_us": 3.84,
+        "speedup": 15.15
+      },
+      {
+        "rule_count": 500,
+        "baseline_scans": 1000,
+        "pruned_steps": 1,
+        "compression_pct": 99.9,
+        "baseline_us": 384.24,
+        "pruned_us": 14.48,
+        "speedup": 26.54
+      },
+      {
+        "rule_count": 1000,
+        "baseline_scans": 2000,
+        "pruned_steps": 1,
+        "compression_pct": 99.95,
+        "baseline_us": 749.52,
+        "pruned_us": 26.89,
+        "speedup": 27.87
+      }
+    ],
+    "zadeh_paradox": {
+      "conflict_factor_k": 0.9999,
+      "m1_sensor": {
+        "B": 0.01,
+        "S": 0.0,
+        "L": 0.99
+      },
+      "m2_cv": {
+        "B": 0.01,
+        "S": 0.99,
+        "L": 0.0
+      },
+      "classic_dempster": {
+        "B": 1.0,
+        "S": 0.0,
+        "L": 0.0
+      },
+      "murphy_corrected": {
+        "B": 0.000204,
+        "S": 0.499898,
+        "L": 0.499898
+      }
+    },
+    "fuzzy_samples": [
+      {
+        "voucher_rmb": 22.5,
+        "overdue_hours": 6,
+        "buyer_credit": 70,
+        "rule_strengths": {
+          "low": 0.0,
+          "medium": 0.8,
+          "generous": 0.0
+        }
+      },
+      {
+        "voucher_rmb": 39.0,
+        "overdue_hours": 6,
+        "buyer_credit": 82,
+        "rule_strengths": {
+          "low": 0.0,
+          "medium": 0.0,
+          "generous": 1.0
+        }
+      },
+      {
+        "voucher_rmb": 39.0,
+        "overdue_hours": 6,
+        "buyer_credit": 94,
+        "rule_strengths": {
+          "low": 0.0,
+          "medium": 0.0,
+          "generous": 1.0
+        }
+      },
+      {
+        "voucher_rmb": 22.5,
+        "overdue_hours": 12,
+        "buyer_credit": 70,
+        "rule_strengths": {
+          "low": 0.0,
+          "medium": 0.75,
+          "generous": 0.0
+        }
+      },
+      {
+        "voucher_rmb": 38.85,
+        "overdue_hours": 12,
+        "buyer_credit": 82,
+        "rule_strengths": {
+          "low": 0.0,
+          "medium": 0.0,
+          "generous": 0.75
+        }
+      },
+      {
+        "voucher_rmb": 38.85,
+        "overdue_hours": 12,
+        "buyer_credit": 94,
+        "rule_strengths": {
+          "low": 0.0,
+          "medium": 0.0,
+          "generous": 0.75
+        }
+      },
+      {
+        "voucher_rmb": 7.5,
+        "overdue_hours": 24,
+        "buyer_credit": 70,
+        "rule_strengths": {
+          "low": 0.8,
+          "medium": 0.0,
+          "generous": 0.0
+        }
+      },
+      {
+        "voucher_rmb": 22.5,
+        "overdue_hours": 24,
+        "buyer_credit": 82,
+        "rule_strengths": {
+          "low": 0.0,
+          "medium": 1.0,
+          "generous": 0.0
+        }
+      },
+      {
+        "voucher_rmb": 39.0,
+        "overdue_hours": 24,
+        "buyer_credit": 94,
+        "rule_strengths": {
+          "low": 0.0,
+          "medium": 0.0,
+          "generous": 1.0
+        }
+      },
+      {
+        "voucher_rmb": 7.5,
+        "overdue_hours": 36,
+        "buyer_credit": 70,
+        "rule_strengths": {
+          "low": 0.75,
+          "medium": 0.0,
+          "generous": 0.0
+        }
+      },
+      {
+        "voucher_rmb": 7.5,
+        "overdue_hours": 36,
+        "buyer_credit": 82,
+        "rule_strengths": {
+          "low": 0.75,
+          "medium": 0.0,
+          "generous": 0.0
+        }
+      },
+      {
+        "voucher_rmb": 22.5,
+        "overdue_hours": 36,
+        "buyer_credit": 94,
+        "rule_strengths": {
+          "low": 0.0,
+          "medium": 0.75,
+          "generous": 0.0
+        }
+      }
+    ],
+    "order_arbitration_summary": {
+      "total": 10,
+      "avg_latency_ms": 0.104,
+      "verdicts": {
+        "ORD-20261001-001": {
+          "verdict": "ELIGIBLE_RETURN",
+          "verdict_zh": "符合 7 天无理由退货（免运费险）",
+          "voucher": 0.0,
+          "latency_ms": 0.097
+        },
+        "ORD-20261001-002": {
+          "verdict": "REJECTED_OPENED",
+          "verdict_zh": "退货驳回（商品已拆封）",
+          "voucher": 0.0,
+          "latency_ms": 0.056
+        },
+        "ORD-20261001-003": {
+          "verdict": "ELIGIBLE_RETURN",
+          "verdict_zh": "符合 7 天无理由退货（免运费险）",
+          "voucher": 0.0,
+          "latency_ms": 0.048
+        },
+        "ORD-20261001-004": {
+          "verdict": "HARD_REJECT_EXPIRED",
+          "verdict_zh": "超期拒退（已签收 242.0h > 216h）",
+          "voucher": 0.0,
+          "latency_ms": 0.049
+        },
+        "ORD-20261001-005": {
+          "verdict": "SPECIAL_APPROVED",
+          "verdict_zh": "双轨特批通过（微超期 12.0h，关怀券 ¥38.85）",
+          "voucher": 38.85,
+          "latency_ms": 0.167
+        },
+        "ORD-20261001-006": {
+          "verdict": "SPECIAL_APPROVED",
+          "verdict_zh": "双轨特批通过（微超期 12.0h，关怀券 ¥38.85）",
+          "voucher": 38.85,
+          "latency_ms": 0.167
+        },
+        "ORD-20261001-007": {
+          "verdict": "ELIGIBLE_RETURN",
+          "verdict_zh": "符合 7 天无理由退货（免运费险）",
+          "voucher": 0.0,
+          "latency_ms": 0.035
+        },
+        "ORD-20261001-008": {
+          "verdict": "HARD_REJECT_BLACKLIST",
+          "verdict_zh": "硬门禁熔断拒退（命中黑名单）",
+          "voucher": 0.0,
+          "latency_ms": 0.037
+        },
+        "ORD-20261001-009": {
+          "verdict": "SPECIAL_APPROVED",
+          "verdict_zh": "双轨特批通过（微超期 24.0h，关怀券 ¥19.07）",
+          "voucher": 19.07,
+          "latency_ms": 0.313
+        },
+        "ORD-20261001-010": {
+          "verdict": "ELIGIBLE_RETURN",
+          "verdict_zh": "符合 7 天无理由退货（免运费险）",
+          "voucher": 0.0,
+          "latency_ms": 0.076
+        }
+      }
+    }
+  },
+  "total_runtime_sec": 3.83
+}
